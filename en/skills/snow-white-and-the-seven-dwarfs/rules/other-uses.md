@@ -10,8 +10,8 @@ _Part of the skill `snow-white-and-the-seven-dwarfs` (§10–§13). Read it when
 | 🟢 GRUMPY breaks | Security, flaws, and the alternative | Objections, weak clauses, what kills the deal, and the alternative proposal | Errors, risks for the audience, copyright | The worst case, and plan B |
 | 🔵 BASHFUL checks | That the chain is followed, and that «done» really means done | That the terms agreed verbally match the ones in writing | That the versions are in order | That the assumptions match the recorded ones |
 | 🟠 HAPPY builds | The code | Proposal, presentation, draft agreement | Texts, cards, layout | The plan |
-| 🟡 SNEEZY connects | Services, incoming and outgoing data | The other party's documents and requirements | Publisher, printing, distribution | Bank, tax office, contracts |
-| 🟣 SLEEPY tests | Opens the screens: flaws and strengths | Rereads the proposal through the recipient's eyes | Tests the product with real users | Simulates the first year |
+| 🟡 SNEEZY connects | Services, incoming and outgoing data | The other party's documents and requirements | Publisher, printing, distribution; social media posts, drafts only | Bank, tax office, contracts |
+| 🟣 SLEEPY tests | Designs the screens, then opens them: flaws and strengths | Rereads the proposal through the recipient's eyes | Tests the product with real users; designs the graphics of posts | Simulates the first year |
 | 🩵 DOPEY counts | Cost of services | Margins, break-even, commissions | Production cost, price, royalties | Return, break-even, opportunity cost |
 
 ## 11. «Dwarves in person» — the people involved

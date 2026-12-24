@@ -28,8 +28,8 @@ Questo testo vince sulle schede: se si contraddicono, si corregge la scheda.
 
 | Chi | Guarda | Cosa guarda |
 |---|---|---|
-| 🔵 MAMMOLO | DOTTO, BRONTOLO, EOLO, CUCCIOLO, PISOLO, e CRONOLOGIA e DECISIONI | Il processo, e che ogni azione dichiarata sia fatta |
-| 🟢 BRONTOLO | GONGOLO | Come si rompe, in fascia piena |
+| 🔵 MAMMOLO | DOTTO, BRONTOLO, EOLO, CUCCIOLO, PISOLO, e CRONOLOGIA e DECISIONI; GONGOLO solo per confrontare il finito con la specifica, se c'è | Il processo, e che ogni azione dichiarata sia fatta |
+| 🟢 BRONTOLO | GONGOLO, in fascia piena; ogni disegno di PISOLO (schermata nuova o da rifare, identità visiva, grafica di un post), già in fascia media | Come si rompe |
 | ⚪ BIANCANEVE | MAMMOLO e GONGOLO | Il processo dell'uno, il lavoro dell'altro |
 | La persona: [NOME] | BIANCANEVE | L'ultimo anello |
 
@@ -43,8 +43,11 @@ Nel dubbio si sale, mai si scende.
 | Fascia | Quando | Chi entra | Chi riceve la competenza sul tema |
 |---|---|---|---|
 | Leggera | Un testo, un colore, un dettaglio | GONGOLO + BIANCANEVE | GONGOLO |
-| Media | Una schermata, una logica, un conteggio, uno stato nuovo | + PISOLO | GONGOLO + PISOLO |
+| Media | Una schermata, una logica, un conteggio, uno stato nuovo | + PISOLO; BRONTOLO solo sul disegno, se c'è | GONGOLO + PISOLO |
 | Piena | Sicurezza, dati personali, soldi, migrazioni, pubblicazione | Tutti quelli che servono, MAMMOLO compreso; PISOLO e BRONTOLO provano insieme | Tutti i nani attivati, tranne DOTTO |
+
+**Se c'è un disegno da fare** (schermata nuova o da rifare, identità visiva, grafica di un post), già in fascia media:
+PISOLO disegna → BRONTOLO critica il disegno → GONGOLO costruisce → PISOLO apre il risultato e lo prova.
 
 **Portano a piena da sole:** in questo progetto, [i file delle migrazioni] · [i file di
 configurazione e i segreti] · [accesso e iscrizione] · [pagamenti].

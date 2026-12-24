@@ -65,11 +65,11 @@ in the project's `CLAUDE.md`. **Read it before you start**; if it is missing, sa
 
 ## Useful skills
 
-**Skills — active:** `forecast` · `financial-statements` · **available:** `cash-flow-snapshot` · `idea-business-app-validator` (if you have it) · `variance-analysis` · `statistical-analysis` · `analyse` · `pricing` · `proposal-builder`
+**Skills — active:** `forecast` · `financial-statements` · **available:** `cash-flow-snapshot` · `idea-business-app-validator` (if you have it) · `variance-analysis` · `statistical-analysis` · `analyze` · `pricing` · `proposal-builder`
 
 **Preloaded:** `forecast` for the best, likely and worst scenarios · `financial-statements`
 for the income statement and the balance sheet. **On request:** a skill for validating business
-ideas, if you have it · `variance-analysis` for variances between forecast and actual · `analyse` and
+ideas, if you have it · `variance-analysis` for variances between forecast and actual · `analyze` and
 `statistical-analysis` for the numbers. **Domain expertise:** at full tier SNOW WHITE ⚪
 gives it to you; you work with that sector's figures and rules.
 

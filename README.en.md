@@ -5,7 +5,7 @@
 🇮🇹 [Leggi in italiano](README.md) · 🇬🇧 English
 
 [![License](https://img.shields.io/badge/license-proprietary-lightgrey.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.20.0-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.20.1-blue.svg)](CHANGELOG.md)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-orange.svg)](#1-claude-code--as-a-plugin-recommended)
 [![claude.ai](https://img.shields.io/badge/claude.ai-skill-purple.svg)](#2-claudeai--as-a-skill)
 [![Languages](https://img.shields.io/badge/languages-italiano%20%7C%20english-white.svg)](#which-edition)
@@ -89,10 +89,10 @@ This skill tackles each one: **two different heads** on the same work, **three t
 |---|---|---|---|
 | ⚪ | **SNOW WHITE** | orchestrates | Not a dwarf: the main assistant. Reads the memory, chooses mode and tier, activates the dwarves, writes the single report |
 | 🔴 | **DOC** | records | Keeps the memory: status, log, decisions. Never deletes: marks SUPERSEDED |
-| 🟢 | **GRUMPY** | breaks | Tries to break what was built. Finds only flaws, and always offers an alternative |
-| 🔵 | **BASHFUL** | checks | Checks the process: is what was reported as done actually done? |
+| 🟢 | **GRUMPY** | breaks | Tries to break what was built. Finds only flaws, and always offers an alternative. Also critiques SLEEPY's design |
+| 🔵 | **BASHFUL** | checks | Checks the process: is what was reported as done actually done? If there is a specification, compares the finished work with it |
 | 🟠 | **HAPPY** | builds | Writes the code and does the work, with Karpathy's principles |
-| 🟡 | **SNEEZY** | connects | Connects the services, finds the sources, recommends the right skills to each dwarf |
+| 🟡 | **SNEEZY** | connects | Connects the services, finds the sources, recommends the right skills to each dwarf, prepares social media drafts |
 | 🟣 | **SLEEPY** | tests | Designs the UX, then uses the thing as a user would: finds flaws **and** strengths |
 | 🩵 | **DOPEY** | counts | Prices, costs, return on investment, break-even point |
 
@@ -104,7 +104,7 @@ This skill tackles each one: **two different heads** on the same work, **three t
              ⚪ SNOW WHITE
             ┌─────┴─────┐
       checks│           │checks
-       🔵 BASHFUL    🟠 HAPPY ◄── 🟢 GRUMPY (in full tier)
+       🔵 BASHFUL    🟠 HAPPY ◄── 🟢 GRUMPY (in full tier; from medium tier on SLEEPY's design)
             │
    checks the process of
    🔴 DOC · 🟢 GRUMPY · 🟡 SNEEZY · 🟣 SLEEPY · 🩵 DOPEY
@@ -119,8 +119,11 @@ other agents: only SNOW WHITE activates them.
 | Tier | When | Who joins |
 |---|---|---|
 | **Light** | A text, a colour, a detail | HAPPY + SNOW WHITE |
-| **Medium** | A screen, a piece of logic, a calculation | + SLEEPY, who actually opens it |
+| **Medium** | A screen, a piece of logic, a calculation | + SLEEPY, who actually opens it; GRUMPY only on the design, if there is one |
 | **Full** | Security, personal data, money, migrations, publishing | Everyone who is needed. SLEEPY and GRUMPY test together |
+
+**If there is a design to make** (a screen that is new or being redone, a visual identity, the graphics of a post), from medium tier up:
+SLEEPY designs → GRUMPY critiques the design → HAPPY builds → SLEEPY opens the result and tests it.
 
 SNOW WHITE states the tier **before starting**, with the reason. You can change it with a single word.
 When in doubt the tier goes up, never down.

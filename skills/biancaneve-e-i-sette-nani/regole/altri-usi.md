@@ -10,8 +10,8 @@ _Parte della skill `biancaneve-e-i-sette-nani` (§10–§13). Si legge quando se
 | 🟢 BRONTOLO rompe | Sicurezza, difetti, e l'alternativa | Obiezioni, clausole deboli, cosa fa saltare l'accordo, e la proposta alternativa | Errori, rischi per il pubblico, diritti d'autore | Lo scenario peggiore, e il piano B |
 | 🔵 MAMMOLO controlla | Che la catena sia rispettata, e che «fatto» sia fatto | Che le condizioni dette siano quelle scritte | Che le versioni siano in ordine | Che le ipotesi siano quelle registrate |
 | 🟠 GONGOLO costruisce | Il codice | Proposta, presentazione, bozza di accordo | Testi, schede, impaginato | Il piano |
-| 🟡 EOLO collega | Servizi, dati in entrata e uscita | Documenti e requisiti dell'altra parte | Editore, stampa, distribuzione | Banca, fisco, contratti |
-| 🟣 PISOLO prova | Apre le schermate: difetti e pregi | Rilegge la proposta come chi la riceve | Prova il prodotto con utenti veri | Simula il primo anno |
+| 🟡 EOLO collega | Servizi, dati in entrata e uscita | Documenti e requisiti dell'altra parte | Editore, stampa, distribuzione; post per i social, solo bozze | Banca, fisco, contratti |
+| 🟣 PISOLO prova | Disegna le schermate, poi le apre: difetti e pregi | Rilegge la proposta come chi la riceve | Prova il prodotto con utenti veri; disegna la grafica dei post | Simula il primo anno |
 | 🩵 CUCCIOLO conta | Costi dei servizi | Margini, pareggio, provvigioni | Costo di produzione, prezzo, diritti | Rendimento, pareggio, costo opportunità |
 
 ## 11. «Nani in persona» — le persone in gioco

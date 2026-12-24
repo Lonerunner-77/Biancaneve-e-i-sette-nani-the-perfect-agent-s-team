@@ -1,5 +1,12 @@
 # Cronologia
 
+## 1.20.1 — 24 dicembre 2026
+
+- **Allineati alla 1.20.0 i testi rimasti indietro:** modello del progetto, README, tabelle delle fasce e delle skill, scheda di BIANCANEVE.
+- **BRONTOLO (GRUMPY)** critica ogni disegno di PISOLO, non solo le schermate; ora lo dice anche la sua descrizione.
+- **EOLO (SNEEZY):** i post li pubblica la persona, sempre.
+- **Skill:** quelle di disegno passano da GONGOLO a PISOLO; in inglese la skill `analyze` riprende il suo nome vero.
+
 ## 1.20.0 — 24 dicembre 2026
 
 - **PISOLO (SLEEPY) è anche il grafico esperto di UX design.** Disegna prima che GONGOLO costruisca, poi apre il risultato e

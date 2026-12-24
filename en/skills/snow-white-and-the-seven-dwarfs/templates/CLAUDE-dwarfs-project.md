@@ -28,8 +28,8 @@ This text takes precedence over the cards: if they conflict, the card is correct
 
 | Who | Watches | What they watch |
 |---|---|---|
-| 🔵 BASHFUL | DOC, GRUMPY, SNEEZY, DOPEY, SLEEPY, and LOG and DECISIONS | The process, and that every action reported as done was actually done |
-| 🟢 GRUMPY | HAPPY | How it breaks, in full tier |
+| 🔵 BASHFUL | DOC, GRUMPY, SNEEZY, DOPEY, SLEEPY, and LOG and DECISIONS; HAPPY only to compare the finished work with the specification, if there is one | The process, and that every action reported as done was actually done |
+| 🟢 GRUMPY | HAPPY, in full tier; every design by SLEEPY (a screen that is new or being redone, a visual identity, the graphics of a post), from medium tier up | How it breaks |
 | ⚪ SNOW WHITE | BASHFUL and HAPPY | BASHFUL's process, HAPPY's work |
 | The person: [NAME] | SNOW WHITE | The last link |
 
@@ -43,8 +43,11 @@ When in doubt, go up, never down.
 | Tier | When | Who joins | Who gets the topic expertise |
 |---|---|---|---|
 | Light | A text, a colour, a detail | HAPPY + SNOW WHITE | HAPPY |
-| Medium | A screen, a piece of logic, a calculation, a new state | + SLEEPY | HAPPY + SLEEPY |
+| Medium | A screen, a piece of logic, a calculation, a new state | + SLEEPY; GRUMPY only on the design, if there is one | HAPPY + SLEEPY |
 | Full | Security, personal data, money, migrations, publishing | Everyone who is needed, BASHFUL included; SLEEPY and GRUMPY test together | All the activated dwarves, except DOC |
+
+**If there is a design to make** (a screen that is new or being redone, a visual identity, the graphics of a post), from medium tier up:
+SLEEPY designs → GRUMPY critiques the design → HAPPY builds → SLEEPY opens the result and tests it.
 
 **Make a job full tier by themselves:** in this project, [the migration files] · [the configuration
 files and the secrets] · [login and sign-up] · [payments].

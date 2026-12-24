@@ -62,7 +62,7 @@ you ran.
 
 ## Useful skills, if available
 
-**Skills — active:** `test-driven-development` · `requesting-code-review` · `receiving-code-review` · **available:** `firecrawl-build` · `firecrawl-build-search` · `firecrawl-build-scrape` · `firecrawl-build-interact` (for apps whose code pulls data from the web with Firecrawl; SNEEZY 🟡 assigns them) · `systematic-debugging` · `writing-plans` · `executing-plans` · `system-design` · `prototype` · `copywriting`; the `karpathy` rule at all times · `impeccable` · `ponytail` for code (the smallest change that solves everything, full level)
+**Skills — active:** `test-driven-development` · `requesting-code-review` · `receiving-code-review` · **available:** `firecrawl-build` · `firecrawl-build-search` · `firecrawl-build-scrape` · `firecrawl-build-interact` (for apps whose code pulls data from the web with Firecrawl; SNEEZY 🟡 assigns them) · `systematic-debugging` · `writing-plans` · `executing-plans` · `system-design` · `prototype` · `copywriting`; the `karpathy` rule at all times · `impeccable` (building and polishing, on SLEEPY's design) · `ponytail` for code (the smallest change that solves everything, full level)
 
 **Domain expertise, always:** whoever builds must be the expert. SNOW WHITE ⚪ gives it to you in the
 brief; if it is missing, ask for it. **Preloaded:** `test-driven-development` for the code ·

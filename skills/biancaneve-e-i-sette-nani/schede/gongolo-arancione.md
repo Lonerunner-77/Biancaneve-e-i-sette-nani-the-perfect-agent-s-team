@@ -62,7 +62,7 @@ hai eseguito.
 
 ## Skill utili, se ci sono
 
-**Skill — attive:** `test-driven-development` · `requesting-code-review` · `receiving-code-review` · **disponibili:** `firecrawl-build` · `firecrawl-build-search` · `firecrawl-build-scrape` · `firecrawl-build-interact` (app che nel codice prendono dati dal web con Firecrawl; le assegna EOLO 🟡) · `systematic-debugging` · `writing-plans` · `executing-plans` · `system-design` · `prototype` · `copywriting`; regola `karpathy` sempre · `impeccable` · `ponytail` per il codice (la modifica più piccola che risolve tutto, livello full)
+**Skill — attive:** `test-driven-development` · `requesting-code-review` · `receiving-code-review` · **disponibili:** `firecrawl-build` · `firecrawl-build-search` · `firecrawl-build-scrape` · `firecrawl-build-interact` (app che nel codice prendono dati dal web con Firecrawl; le assegna EOLO 🟡) · `systematic-debugging` · `writing-plans` · `executing-plans` · `system-design` · `prototype` · `copywriting`; regola `karpathy` sempre · `impeccable` (costruire e rifinire, sul disegno di PISOLO) · `ponytail` per il codice (la modifica più piccola che risolve tutto, livello full)
 
 **Competenza sul tema, sempre:** chi costruisce deve essere l'esperto. Te la dà BIANCANEVE ⚪ nel
 mandato; se manca, la chiedi. **Precaricate:** `test-driven-development` per il codice ·

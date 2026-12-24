@@ -8,8 +8,8 @@ before using one of the skills below with its conditions. The `dwarves-…` tool
 
 | Dwarf | Skills to load when needed | When needed |
 |---|---|---|
-| 🟠 HAPPY | `animate` · `animate-expo` · `gestures` · `choreograph` · `mobile-native` · `apple-design` · `emil-design-eng` · `remove-animations` · `pick-ui-library` · `frontend-design` · `web-artifacts-builder` · `mcp-builder` · `tool-design` · `firecrawl-build` · `firecrawl-build-search` · `firecrawl-build-scrape` · `firecrawl-build-interact` | Interfaces, animations, mobile apps, web pages, tools for agents; apps whose code pulls data from the web with Firecrawl |
-| 🟣 SLEEPY | `review-animations` · `find-animation-opportunities` · `animation-performance` · `chrome-browser` | Testing and critiquing interfaces and motion in the browser |
+| 🟠 HAPPY | `animate` · `animate-expo` · `gestures` · `choreograph` · `mobile-native` · `remove-animations` · `pick-ui-library` · `web-artifacts-builder` · `mcp-builder` · `tool-design` · `firecrawl-build` · `firecrawl-build-search` · `firecrawl-build-scrape` · `firecrawl-build-interact` | Building SLEEPY's design: interfaces, animations, mobile apps, web pages, tools for agents; apps whose code pulls data from the web with Firecrawl |
+| 🟣 SLEEPY | `frontend-design` · `apple-design` · `emil-design-eng` · `review-animations` · `find-animation-opportunities` · `animation-performance` · `chrome-browser` | Designing interfaces; testing interfaces and motion in the browser |
 | 🔴 DOC | `animation-vocabulary` · `docx` · `pptx` | Motion terms; Word documents and presentations |
 | 🩵 DOPEY | `xlsx` | Spreadsheets for numbers and plans |
 | 🟡 SNEEZY | `deep-research` · `google-workspace` · `firecrawl-build-onboarding` · `mcp-to-cli` | In-depth research, Google services, Firecrawl key and sign-up for an app, connections |

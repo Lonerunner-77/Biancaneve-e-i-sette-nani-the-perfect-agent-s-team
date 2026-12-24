@@ -7,8 +7,8 @@ una delle skill qui sotto con le loro condizioni. Gli strumenti `nani-…` sono 
 
 | Nano | Skill da caricare all'occorrenza | Quando servono |
 |---|---|---|
-| 🟠 GONGOLO | `animate` · `animate-expo` · `gestures` · `choreograph` · `mobile-native` · `apple-design` · `emil-design-eng` · `remove-animations` · `pick-ui-library` · `frontend-design` · `web-artifacts-builder` · `mcp-builder` · `tool-design` · `firecrawl-build` · `firecrawl-build-search` · `firecrawl-build-scrape` · `firecrawl-build-interact` | Interfacce, animazioni, app mobili, pagine web, strumenti per agenti; app che nel loro codice prendono dati dal web con Firecrawl |
-| 🟣 PISOLO | `review-animations` · `find-animation-opportunities` · `animation-performance` · `chrome-browser` | Provare e criticare interfacce e movimento nel browser |
+| 🟠 GONGOLO | `animate` · `animate-expo` · `gestures` · `choreograph` · `mobile-native` · `remove-animations` · `pick-ui-library` · `web-artifacts-builder` · `mcp-builder` · `tool-design` · `firecrawl-build` · `firecrawl-build-search` · `firecrawl-build-scrape` · `firecrawl-build-interact` | Costruire il disegno di PISOLO: interfacce, animazioni, app mobili, pagine web, strumenti per agenti; app che nel loro codice prendono dati dal web con Firecrawl |
+| 🟣 PISOLO | `frontend-design` · `apple-design` · `emil-design-eng` · `review-animations` · `find-animation-opportunities` · `animation-performance` · `chrome-browser` | Disegnare interfacce; provare interfacce e movimento nel browser |
 | 🔴 DOTTO | `animation-vocabulary` · `docx` · `pptx` | Termini del movimento; documenti Word e presentazioni |
 | 🩵 CUCCIOLO | `xlsx` | Fogli di calcolo per conti e piani |
 | 🟡 EOLO | `deep-research` · `google-workspace` · `firecrawl-build-onboarding` · `mcp-to-cli` | Ricerche lunghe, servizi Google, chiave e iscrizione a Firecrawl per un'app, collegamenti |

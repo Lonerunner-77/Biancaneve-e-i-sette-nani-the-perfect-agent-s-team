@@ -5,7 +5,7 @@
 🇮🇹 Italiano · 🇬🇧 [Read in English](README.en.md)
 
 [![Licenza](https://img.shields.io/badge/licenza-proprietaria-lightgrey.svg)](LICENSE)
-[![Versione](https://img.shields.io/badge/versione-1.20.0-blue.svg)](CHANGELOG.md)
+[![Versione](https://img.shields.io/badge/versione-1.20.1-blue.svg)](CHANGELOG.md)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-orange.svg)](#1-claude-code--come-plugin-consigliato)
 [![claude.ai](https://img.shields.io/badge/claude.ai-skill-purple.svg)](#2-claudeai--come-skill)
 [![Lingue](https://img.shields.io/badge/lingue-italiano%20%7C%20english-white.svg)](#quale-edizione)
@@ -76,10 +76,10 @@ controllo, **una memoria su file**, e un nano che **conta** prima di decidere.
 |---|---|---|---|
 | ⚪ | **BIANCANEVE** | orchestrare | Non è un nano: è l'assistente principale. Legge la memoria, sceglie modalità e fascia, attiva i nani, scrive il referto unico |
 | 🔴 | **DOTTO** | registrare | Tiene la memoria: stato, cronologia, decisioni. Non cancella mai: marca SUPERATO |
-| 🟢 | **BRONTOLO** | rompere | Prova a rompere ciò che è stato costruito. Trova solo difetti, e dà sempre un'alternativa |
-| 🔵 | **MAMMOLO** | controllare | Controlla il processo: ciò che è dichiarato fatto è fatto davvero? |
+| 🟢 | **BRONTOLO** | rompere | Prova a rompere ciò che è stato costruito. Trova solo difetti, e dà sempre un'alternativa. Critica anche il disegno di PISOLO |
+| 🔵 | **MAMMOLO** | controllare | Controlla il processo: ciò che è dichiarato fatto è fatto davvero? Se c'è una specifica, confronta il lavoro finito con quella |
 | 🟠 | **GONGOLO** | costruire | Scrive il codice e fa il lavoro, con i principi di Karpathy |
-| 🟡 | **EOLO** | collegare | Collega i servizi, cerca le fonti, consiglia le skill giuste a ogni nano |
+| 🟡 | **EOLO** | collegare | Collega i servizi, cerca le fonti, consiglia le skill giuste a ogni nano, prepara le bozze per i social |
 | 🟣 | **PISOLO** | provare | Disegna la UX, poi usa la cosa come un utente: trova difetti **e** pregi |
 | 🩵 | **CUCCIOLO** | contare | Prezzi, costi, ritorno dell'investimento, punto di pareggio |
 
@@ -91,7 +91,7 @@ controllo, **una memoria su file**, e un nano che **conta** prima di decidere.
              ⚪ BIANCANEVE
             ┌─────┴─────┐
    controlla│           │controlla
-       🔵 MAMMOLO    🟠 GONGOLO ◄── 🟢 BRONTOLO (in fascia piena)
+       🔵 MAMMOLO    🟠 GONGOLO ◄── 🟢 BRONTOLO (in fascia piena; già in media sul disegno di PISOLO)
             │
    controlla il processo di
    🔴 DOTTO · 🟢 BRONTOLO · 🟡 EOLO · 🟣 PISOLO · 🩵 CUCCIOLO
@@ -106,8 +106,11 @@ li attiva solo BIANCANEVE.
 | Fascia | Quando | Chi entra |
 |---|---|---|
 | **Leggera** | Un testo, un colore, un dettaglio | GONGOLO + BIANCANEVE |
-| **Media** | Una schermata, una logica, un conteggio | + PISOLO, che la apre davvero |
+| **Media** | Una schermata, una logica, un conteggio | + PISOLO, che la apre davvero; BRONTOLO solo sul disegno, se c'è |
 | **Piena** | Sicurezza, dati personali, soldi, migrazioni, pubblicazione | Tutti quelli che servono. PISOLO e BRONTOLO provano insieme |
+
+**Se c'è un disegno da fare** (schermata nuova o da rifare, identità visiva, grafica di un post), già in fascia media:
+PISOLO disegna → BRONTOLO critica il disegno → GONGOLO costruisce → PISOLO apre il risultato e lo prova.
 
 La fascia la dice BIANCANEVE **prima di cominciare**, con il perché. Tu la cambi con una parola.
 Nel dubbio si sale, mai si scende.
