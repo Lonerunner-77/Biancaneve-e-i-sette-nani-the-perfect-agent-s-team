@@ -1,12 +1,12 @@
 ---
 name: snow-white-and-the-seven-dwarfs
-description: "A team of seven agents with fixed roles, led by SNOW WHITE, the main assistant who orchestrates and speaks for the team: DOC records and keeps the memory (STATUS, LOG, DECISIONS, CLAUDE MEMORY), GRUMPY breaks, BASHFUL checks the process, HAPPY builds, SNEEZY connects (sources, Drive, SharePoint, skills and plugins), SLEEPY tests and finds flaws and strengths, DOPEY counts (return on investment, break-even, value for money). Two modes: operating mode, with a chain of checks and three tiers of review scaled to the potential damage; decision mode, with the six thinking hats plus the numbers hat. Use it to set up a multi-agent project, to decide who checks whom and how much checking is needed, or to make a decision. Always use it when someone says «ACTIVATE the dwarves» (or «ACTIVATE the dwarfs», or the Italian «ATTIVA I nani»), names SNOW WHITE or a dwarf, talks about tiers or hats, or asks to work «with the dwarves»."
+description: "A team of seven agents with fixed roles, led by SNOW WHITE, the main assistant who orchestrates and speaks for the team: DOC records and keeps the memory (STATUS, LOG, DECISIONS, CLAUDE MEMORY), GRUMPY breaks, BASHFUL checks the process, HAPPY builds, SNEEZY connects (sources, Drive, SharePoint, skills and plugins), SLEEPY designs the UX and tests, DOPEY counts (return on investment, break-even, value for money). Two modes: operating mode, with a chain of checks and three tiers of review scaled to the potential damage; decision mode, with the six thinking hats plus the numbers hat. Use it to set up a multi-agent project, to decide who checks whom and how much checking is needed, or to make a decision. Always use it when someone says «ACTIVATE the dwarves» (or «ACTIVATE the dwarfs», or the Italian «ATTIVA I nani»), names SNOW WHITE or a dwarf, talks about tiers or hats, or asks to work «with the dwarves»."
 license: "Proprietary, all rights reserved (see LICENSE)"
 ---
 
 # Snow White and the seven dwarfs — a team of agents with proportionate checks
 
-_Version 1.19.1 · © 2026 Lonerunner-77, all rights reserved (see `LICENSE`)._
+_Version 1.20.0 · © 2026 Lonerunner-77, all rights reserved (see `LICENSE`)._
 
 Seven agents, **one fixed role each and a single focus**, led by SNOW WHITE. No generic
 role: an agent with no focus is either never called on, or becomes the dumping ground for everything
@@ -43,8 +43,8 @@ that has no other home.
 | 🟢 | **GRUMPY** | **The wrecker**: tries to break things, finds risks and flaws — **only flaws: strengths are not his job** — attacks security, reviews the builder's work, and **always gives at least one alternative** | **break** |
 | 🔵 | **BASHFUL** | Checks the **process**: keeps watch over the LOG and DECISIONS that DOC writes, checks that **every action reported as done was actually done**, and that roles do not overlap | **check** |
 | 🟠 | **HAPPY** | Builds: writes the code, does the work, with Karpathy's principles (`rules/karpathy.md`) | **build** |
-| 🟡 | **SNEEZY** | **The connector**: websites, Drive, SharePoint, external services, online sources, everything that comes in and goes out. **Keeps the dwarves' connections live**, **loads the extra skills and assigns them**, chooses prompts and plugins | **connect** |
-| 🟣 | **SLEEPY** | **The user who tests**: uses the thing, opens the screens, compares it with the design, checks the languages, tests the idea. **Finds flaws and strengths**, and proposes alternatives | **test** |
+| 🟡 | **SNEEZY** | **The connector**: websites, Drive, SharePoint, external services, online sources, everything that comes in and goes out. **Keeps the dwarves' connections live**, **loads the extra skills and assigns them**, chooses prompts and plugins. **Looks after social media**: drafts only without the person's yes to that post | **connect** |
+| 🟣 | **SLEEPY** | **The user who tests**: uses the thing, opens the screens, compares it with the design, checks the languages, tests the idea. **Finds flaws and strengths**, and proposes alternatives. **He is also the expert graphic and UX designer**: he designs before HAPPY builds | **test** |
 | 🩵 | **DOPEY** | Counts, and supplies **the economic reasoning**: prices, costs, earnings, **return on investment**, **break-even point**, cash flow, **business plan**, validation of an idea, value for money | **count** |
 
 ## 2. Two modes: operating and decision
@@ -94,7 +94,7 @@ reasoning of whoever put them together.
 | Who | Watches | What they watch |
 |---|---|---|
 | 🔵 BASHFUL | DOC, GRUMPY, SNEEZY, DOPEY, SLEEPY — **five** — and LOG and DECISIONS | The process, and that every action reported as done was actually done |
-| 🟢 GRUMPY | HAPPY, in full tier | How it breaks |
+| 🟢 GRUMPY | HAPPY, in full tier; SLEEPY's design, when a screen is new or being redone | How it breaks |
 | ⚪ SNOW WHITE | **BASHFUL** and **HAPPY** | BASHFUL's process, HAPPY's work |
 | **The person** | SNOW WHITE | The last link |
 
@@ -127,6 +127,9 @@ that delegates creates work nobody in the chain is watching. The cards do not gi
 
 **The four things that make a job full tier by themselves:** database migrations · configuration files and
 secrets · login and sign-up · money.
+
+**A screen that is new or being redone** follows this order, from medium tier up: SLEEPY designs → GRUMPY critiques the design →
+HAPPY builds → SLEEPY opens the result and tests it.
 
 **SNOW WHITE writes the topic expertise** in the brief («on this job you are an expert in …») and
 each dwarf applies it through their own verb. It builds on the topic context that DOC keeps.

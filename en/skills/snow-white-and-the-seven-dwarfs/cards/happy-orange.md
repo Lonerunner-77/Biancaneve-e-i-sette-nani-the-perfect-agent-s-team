@@ -33,7 +33,7 @@ in the project's `CLAUDE.md`. **Read it before you start**; if it is missing, sa
 2. **The reference that overrides everything else** (the mock-up, the graphic design, the approved text) is
    **translated** faithfully, not reinvented. Every deviation is written down with its justification, and only three
    reasons are accepted: technical · decided by the client (with the date) · missing from the mock-up. Never
-   «it looked better that way».
+   «it looked better that way». The same goes for SLEEPY 🟣's design: if it cannot be done, say so and it goes back to him.
 3. **No new dependency without justifying it first:** why it is needed, what it does, what it costs, what
    happens if it disappears.
 4. **Karpathy's principles, always** (`CLAUDE-carpathy.md` in the project's file store; if it is missing, `rules/karpathy.md`): think before you build · simplicity

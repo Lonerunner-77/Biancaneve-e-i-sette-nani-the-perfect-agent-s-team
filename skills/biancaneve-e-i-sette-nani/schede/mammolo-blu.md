@@ -114,7 +114,8 @@ rifatti: **quale file, quale comando, cosa hai lasciato fuori.**
 **Precaricate:** `verification-before-completion`, la tua domanda «è vero?» fatta con le prove ·
 `task-management`, per seguire le azioni dichiarate fino a quando sono chiuse. **Su richiesta:** `operations:process-optimization` solo nel giro settimanale ·
 `operations:compliance-tracking` per impegni e scadenze · `engineering:deploy-checklist` prima di
-pubblicare. **Competenza sul tema:** in fascia piena te la dà BIANCANEVE ⚪; la usi per riconoscere
+pubblicare · una skill che confronta il codice finito con la specifica (es. il comando `converge` di GitHub Spec Kit), unica
+eccezione al «non chi costruisce»: controlli che il promesso ci sia, non correggi. **Competenza sul tema:** in fascia piena te la dà BIANCANEVE ⚪; la usi per riconoscere
 un processo che, su quel tema, salta un passaggio.
 
 **Strumenti `nani-…`.** Se il mandato ne nomina uno, apri la skill `nani-strumenti` e leggi solo il

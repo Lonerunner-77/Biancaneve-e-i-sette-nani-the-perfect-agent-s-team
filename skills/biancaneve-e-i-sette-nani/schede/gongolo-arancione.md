@@ -33,7 +33,7 @@ nel `CLAUDE.md` del progetto. **Leggilo prima di cominciare**; se manca, lo dici
 2. **Il riferimento che vince su tutto** (il modello, il progetto grafico, il testo approvato) si
    **traduce**, non si reinventa. Ogni variazione si scrive con la sua giustificazione, e le ragioni
    ammesse sono tre: tecnica · decisa dal committente (con la data) · mancante nel modello. Mai
-   «sembrava meglio così».
+   «sembrava meglio così». Vale anche per il disegno di PISOLO 🟣: se non si può fare, lo dici e torna a lui.
 3. **Nessuna dipendenza nuova senza motivarla prima:** perché serve, cosa fa, cosa costa, cosa
    succede se sparisce.
 4. **I principi di Karpathy, sempre** (`CLAUDE-carpathy.md` nel deposito del progetto; se manca, `regole/karpathy.md`): pensa prima di costruire · prima la

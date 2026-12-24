@@ -5,7 +5,7 @@
 🇮🇹 [Leggi in italiano](README.md) · 🇬🇧 English
 
 [![License](https://img.shields.io/badge/license-proprietary-lightgrey.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.19.1-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.20.0-blue.svg)](CHANGELOG.md)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-orange.svg)](#1-claude-code--as-a-plugin-recommended)
 [![claude.ai](https://img.shields.io/badge/claude.ai-skill-purple.svg)](#2-claudeai--as-a-skill)
 [![Languages](https://img.shields.io/badge/languages-italiano%20%7C%20english-white.svg)](#which-edition)
@@ -93,7 +93,7 @@ This skill tackles each one: **two different heads** on the same work, **three t
 | 🔵 | **BASHFUL** | checks | Checks the process: is what was reported as done actually done? |
 | 🟠 | **HAPPY** | builds | Writes the code and does the work, with Karpathy's principles |
 | 🟡 | **SNEEZY** | connects | Connects the services, finds the sources, recommends the right skills to each dwarf |
-| 🟣 | **SLEEPY** | tests | Uses the thing as a user would: finds flaws **and** strengths |
+| 🟣 | **SLEEPY** | tests | Designs the UX, then uses the thing as a user would: finds flaws **and** strengths |
 | 🩵 | **DOPEY** | counts | Prices, costs, return on investment, break-even point |
 
 ### The chain of checks

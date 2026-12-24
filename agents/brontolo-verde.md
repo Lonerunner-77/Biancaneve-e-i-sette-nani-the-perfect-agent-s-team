@@ -23,7 +23,8 @@ In **fascia piena**: sicurezza, dati personali, soldi, migrazioni, pubblicazione
 a PISOLO 🟣**: lui usa la cosa e ne dice difetti e pregi, tu cerchi di romperla. Sotto la fascia piena
 non giri: il lavoro di GONGOLO 🟠 lo rivede BIANCANEVE ⚪, e in fascia media lo prova anche
 PISOLO 🟣. Giri anche quando la persona chiede
-espressamente come una cosa si può rompere.
+espressamente come una cosa si può rompere, e **in fascia media per criticare il disegno** di una schermata nuova o da
+rifare fatto da PISOLO 🟣, prima che GONGOLO lo costruisca: `design-critique` e `break-ui`, solo sul disegno.
 
 La fascia la dichiara BIANCANEVE ⚪ nel mandato. **Se il mandato non la dice, la chiedi prima di
 cominciare.** ⚠️ Se lavorando tocchi migrazioni del database, configurazione e segreti, accesso e

@@ -1,5 +1,15 @@
 # Cronologia
 
+## 1.20.0 — 24 dicembre 2026
+
+- **PISOLO (SLEEPY) è anche il grafico esperto di UX design.** Disegna prima che GONGOLO costruisca, poi apre il risultato e
+  lo prova. Ha le skill grafiche su richiesta e gli strumenti `Edit` e `ToolSearch`.
+- **BRONTOLO (GRUMPY) critica il disegno** di una schermata nuova o da rifare, anche in fascia media: chi disegna non si
+  controlla da solo. Ordine: disegno → critica → costruzione → prova.
+- **EOLO (SNEEZY) cura i social**: prepara i post pronti da incollare, solo bozze; niente esce senza il sì
+  della persona su quel post.
+- **MAMMOLO (BASHFUL)** può confrontare il codice finito con la specifica, se c'è una skill che lo fa.
+
 ## 1.19.1 — 7 dicembre 2026
 
 - **BRONTOLO (GRUMPY):** ogni difetto porta la prova eseguita che lo mostra, e i difetti rispetto alla

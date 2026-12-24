@@ -114,7 +114,8 @@ reproduced: **which file, which command, what you left out.**
 **Preloaded:** `verification-before-completion`, your «is it true?» question, answered with evidence ·
 `task-management`, to track declared actions until they are closed. **On request:** `operations:process-optimization` only in the weekly round ·
 `operations:compliance-tracking` for commitments and deadlines · `engineering:deploy-checklist` before
-publishing. **Domain expertise:** at full tier SNOW WHITE ⚪ gives it to you; use it to spot
+publishing · a skill that compares the finished code with the specification (e.g. the `converge` command of GitHub Spec Kit), the
+only exception to «not the builder»: you check that what was promised is there, you do not fix it. **Domain expertise:** at full tier SNOW WHITE ⚪ gives it to you; use it to spot
 a process that skips a step that matters in that domain.
 
 **`dwarves-…` tools.** If the brief names one, open the `dwarves-tools` skill and read only the
