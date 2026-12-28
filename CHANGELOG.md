@@ -1,5 +1,15 @@
 # Cronologia
 
+## 1.21.1 — 28 dicembre 2026
+
+- **Precaricato solo ciò che un nano usa praticamente sempre.** Il resto lo carica lui, per obbligo, quando c'è quel caso.
+  - PISOLO (SLEEPY): entrano `frontend-design`, `accessibility-review`, `ux-copy` e `chrome-devtools`.
+  - GONGOLO (HAPPY): resta `test-driven-development`; le due skill di revisione quando servono, senza lanciare agenti.
+  - MAMMOLO (BASHFUL): resta `verification-before-completion`; esce `task-management`, che crea file non chiesti.
+  - DOTTO (DOC): `pdf` solo se c'è un PDF; esce `memory-management`, che tiene una memoria diversa dalla nostra.
+  - CUCCIOLO (DOPEY): nessuna, perché cambia con il conto; `forecast` serve per le previsioni di vendita da CRM.
+- **MAMMOLO (BASHFUL) può vedere:** browser in sola visione e lettura delle pagine pubbliche, per controllare ciò che è dichiarato fatto.
+
 ## 1.21.0 — 28 dicembre 2026 (con `nani-strumenti` e `dwarves-tools` 1.3.0)
 
 - **La prima domanda è «Dov'è la cartella del progetto?».** La skill vi installa **sei** file: ai cinque di prima si aggiunge

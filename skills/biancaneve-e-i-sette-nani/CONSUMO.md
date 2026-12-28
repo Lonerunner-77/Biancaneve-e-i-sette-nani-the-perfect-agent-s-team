@@ -1,6 +1,6 @@
 # Quanto consuma la skill
 
-_Misure della versione 1.21.0 (28 dicembre 2026). I caratteri sono contati sui file; i token sono una
+_Misure della versione 1.21.1 (28 dicembre 2026). I caratteri sono contati sui file; i token sono una
 **stima** (in italiano circa un token ogni 3–3,5 caratteri), non una misura. Per la misura esatta: in
 Claude Code il comando `/context`, prima e dopo «ATTIVA I nani»._
 
@@ -11,8 +11,8 @@ Claude Code il comando `/context`, prima e dopo «ATTIVA I nani»._
 | La skill è installata ma non la usi | Solo la descrizione (954 caratteri) | 270–320 a conversazione |
 | Dici «ATTIVA I nani» | `SKILL.md` (19.543 caratteri) | 5.600–6.500 |
 | Prima volta in un progetto | + `regole/memoria.md` e il modello `CLAUDE-progetto-nani.md` | + 3.700–4.300 |
-| Parte un nano (Claude Code, agenti veri) | La sua scheda, **nel contesto del nano**, non in quello principale | 1.700–4.200 per nano |
-| In una chat senza agenti (claude.ai) | Le schede dei nani che BIANCANEVE interpreta | 1.700–4.200 per scheda |
+| Parte un nano (Claude Code, agenti veri) | La sua scheda, **nel contesto del nano**, non in quello principale | 1.800–4.200 per nano |
+| In una chat senza agenti (claude.ai) | Le schede dei nani che BIANCANEVE interpreta | 1.800–4.200 per scheda |
 
 Prima della 1.16.0 `SKILL.md` aveva 29.877 caratteri (8.500–10.000 token): ora il nucleo pesa circa un terzo in meno.
 
@@ -23,7 +23,7 @@ mandato e referto. Il resto sta in file che si leggono **solo quando servono**:
 
 | File | Caratteri | Token (stima) | Chi lo legge, e quando |
 |---|---:|---:|---|
-| `regole/skill-dei-nani.md` | 6.745 | 1.900–2.200 | EOLO ogni volta che gira; BIANCANEVE quando scrive un mandato |
+| `regole/skill-dei-nani.md` | 6.981 | 2.000–2.300 | EOLO ogni volta che gira; BIANCANEVE quando scrive un mandato |
 | `regole/skill-eolo.md` | 5.389 | 1.500–1.800 | Solo EOLO, solo quando serve: skill fuori elenco e le loro condizioni |
 | `regole/memoria.md` | 8.002 | 2.300–2.700 | BIANCANEVE la prima volta in un progetto e prima di un handoff |
 | `regole/altri-usi.md` | 3.208 | 920–1.100 | Fuori dal codice, «nani in persona», progetto nuovo |
@@ -39,12 +39,12 @@ mandato e referto. Il resto sta in file che si leggono **solo quando servono**:
 | Scheda | Caratteri | Token (stima) |
 |---|---:|---:|
 | BIANCANEVE | 8.203 | 2.300–2.700 |
-| PISOLO | 8.339 | 2.400–2.800 |
-| CUCCIOLO | 6.033 | 1.700–2.000 |
-| GONGOLO | 6.733 | 1.900–2.200 |
+| PISOLO | 8.712 | 2.500–2.900 |
+| CUCCIOLO | 6.338 | 1.800–2.100 |
+| GONGOLO | 6.907 | 2.000–2.300 |
 | BRONTOLO | 7.856 | 2.200–2.600 |
-| DOTTO | 9.722 | 2.800–3.200 |
-| MAMMOLO | 10.907 | 3.100–3.600 |
+| DOTTO | 9.856 | 2.800–3.300 |
+| MAMMOLO | 11.879 | 3.400–4.000 |
 | EOLO | 12.518 | 3.600–4.200 |
 
 Con gli agenti veri (Claude Code) ogni scheda resta nel contesto del suo nano, più le skill precaricate
