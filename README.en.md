@@ -5,7 +5,7 @@
 🇮🇹 [Leggi in italiano](README.md) · 🇬🇧 English
 
 [![License](https://img.shields.io/badge/license-proprietary-lightgrey.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.20.1-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.21.0-blue.svg)](CHANGELOG.md)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-orange.svg)](#1-claude-code--as-a-plugin-recommended)
 [![claude.ai](https://img.shields.io/badge/claude.ai-skill-purple.svg)](#2-claudeai--as-a-skill)
 [![Languages](https://img.shields.io/badge/languages-italiano%20%7C%20english-white.svg)](#which-edition)
@@ -31,8 +31,10 @@ PISOLO and CUCCIOLO (see «Which edition»).
   personal data go through everyone.
 - **Two modes.** *Operating mode*, when there is something to do. *Decision mode*, when there is
   only a choice to make: each dwarf wears one of De Bono's six thinking hats, plus the numbers hat.
-- **A memory that is never lost.** Four files, read every session and always kept up to
-  date, in the place you choose: the project folder, Google Drive, SharePoint or OneDrive.
+- **A memory that is never lost.** The first time, it asks where the project folder is and installs the files there
+  (status, log, decisions, KAIZEN…): on disk, on Google Drive, SharePoint or OneDrive.
+- **Costs under control.** The dwarves who record, check and connect run on Sonnet, the builder on Opus. A table notes what
+  each job cost and whether the tier was right.
 - **Honesty, stated up front.** Every important claim carries a certainty grade from A to E, every report
   says what was not verified, and nothing is made up: anything not verified is marked «not
   verified» or taken out.
@@ -88,7 +90,7 @@ This skill tackles each one: **two different heads** on the same work, **three t
 | | Name | Verb | What it does |
 |---|---|---|---|
 | ⚪ | **SNOW WHITE** | orchestrates | Not a dwarf: the main assistant. Reads the memory, chooses mode and tier, activates the dwarves, writes the single report |
-| 🔴 | **DOC** | records | Keeps the memory: status, log, decisions. Never deletes: marks SUPERSEDED |
+| 🔴 | **DOC** | records | Keeps the memory: status, log, decisions, KAIZEN. Never deletes: marks SUPERSEDED |
 | 🟢 | **GRUMPY** | breaks | Tries to break what was built. Finds only flaws, and always offers an alternative. Also critiques SLEEPY's design |
 | 🔵 | **BASHFUL** | checks | Checks the process: is what was reported as done actually done? If there is a specification, compares the finished work with it |
 | 🟠 | **HAPPY** | builds | Writes the code and does the work, with Karpathy's principles |
@@ -126,7 +128,7 @@ other agents: only SNOW WHITE activates them.
 SLEEPY designs → GRUMPY critiques the design → HAPPY builds → SLEEPY opens the result and tests it.
 
 SNOW WHITE states the tier **before starting**, with the reason. You can change it with a single word.
-When in doubt the tier goes up, never down.
+When in doubt the tier goes up, never down. In light tier the registers cost one line: DOC and BASHFUL are not launched.
 
 > **Why tiers.** On a real project, three agents in parallel cost about 590,000 tokens and 13
 > minutes, found 25 flaws and produced 4 decisions. Excellent on a large batch, absurd for a single line.
@@ -149,16 +151,22 @@ When there is nothing to build but there is a choice to make, each dwarf wears a
 The **+1** is the numbers hat: in De Bono's six hats, economics has no place of its own, and a
 decision without figures is just an opinion. **The decision stays yours.**
 
+As a rule a separate agent starts only for the Black hat, and for the Numbers if real money is at stake: the other hats are
+steps done by SNOW WHITE. If you want one agent per hat, write «full hats».
+
 ### The memory
 
-The first time, the skill asks: **«Where do I store the files?»** Then it creates five files and
-keeps them up to date.
+The first time, the skill asks: **«Where is the project folder? I will store the memory files there»**. Then it installs six
+files there, reads them back, tells you which ones it created and where, and keeps them up to date. It does not overwrite the
+ones that already exist. If it cannot write to the folder (for example in a chat with no connections) it hands them to you to
+download.
 
 | File | What it holds |
 |---|---|
 | `STATUS.md` | Where we are, what is open, the next step |
 | `LOG.md` | Everything that was done, in order, with the evidence |
 | `DECISIONS.md` | The register of decisions and open questions |
+| `KAIZEN-MODE.md` | The lessons of each session and the table of costs per tier |
 | `CLAUDE-MEMORY.md` | Lessons and preferences that apply beyond the project |
 | `CLAUDE-carpathy.md` | The principles for whoever builds, which you can adapt |
 
@@ -289,10 +297,13 @@ main skill.
 ## First use
 
 1. Write **«ACTIVATE the dwarves»** and describe the job.
-2. The first time, SNOW WHITE asks where to store the files. Answer.
+2. The first time, SNOW WHITE asks where the project folder is, to install the memory files there. Answer with the path, or
+   with the name of the folder on Drive or SharePoint.
 3. If the project has its own rules (style, test command, files not to touch), copy
    `en/skills/snow-white-and-the-seven-dwarfs/templates/CLAUDE-dwarfs-project.md` into the
    project's `CLAUDE.md` and fill in the square brackets. The dwarves read the rules from there.
+
+**«dwarves status»** tells you in five lines where the project stands, without launching any dwarf.
 
 **Other things that activate it:** naming SNOW WHITE or a dwarf, talking about tiers or hats,
 asking to work «with the dwarves». With **«dwarves in person [topic]»** the steps play the people
@@ -304,7 +315,12 @@ affected by a decision: what they want, what they fear, what would make them say
 
 **Does it cost a lot?**
 It depends on the tier. In the light tier two roles work, in the full tier everyone who is needed.
-The tiers exist precisely so you do not pay for full checks on a detail.
+The tiers exist precisely so you do not pay for full checks on a detail. Before launching more than 3–4 dwarves, SNOW WHITE
+estimates the cost and asks for your yes.
+
+**Which model do the dwarves use?**
+DOC, BASHFUL and SNEEZY Sonnet, HAPPY Opus, the others the session's. For SNOW WHITE, who is the session, Opus is recommended
+(`/model opus`). To change it, edit the `model:` line in the card. This applies in Claude Code, not on claude.ai.
 
 **Do I have to use all seven dwarves?**
 No. Seven is the maximum, not a requirement. A project with no money at stake does not need

@@ -12,7 +12,7 @@ Derivata da oh-my-claudecode (https://github.com/Yeachan-Heo/oh-my-claudecode), 
 consiglio di EOLO 🟡. Senza uno dei due, non si usa.
 
 **In che fascia.** In tutte e tre: leggera, media, piena. La fascia la dice il mandato. Se il
-mandato non la dice, GONGOLO la chiede prima di cominciare. La skill non cambia la fascia e non
+mandato non la dice, GONGOLO considera media, lo scrive nel referto e va avanti. La skill non cambia la fascia e non
 cambia chi rivede il lavoro dopo.
 
 **Cosa prevale.** Questo ordine, dal più forte:

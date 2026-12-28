@@ -115,6 +115,8 @@ NOME_REPO = "Biancaneve-e-i-sette-nani-the-perfect-agent-s-team"
 
 def cerca_spie(nome, testo):
     testo = testo.replace(NOME_REPO, "")
+    # I nomi degli strumenti MCP sono lunghi ma pubblici. Con una cifra dentro restano sospetti: può essere l'id di un connettore.
+    testo = re.sub(r"\bmcp__[A-Za-z_-]+(?![A-Za-z0-9_-])", "", testo)
     for regex, cosa in SPIE:
         m = re.search(regex, testo)
         if m:
@@ -195,6 +197,15 @@ def versione_di(rel):
         return json.loads((ROOT / rel).read_text(encoding="utf-8")).get("version", "?")
     except (OSError, ValueError):
         return "?"
+
+# I sei file della memoria: cinque modelli più la copia di karpathy.md. Senza, la prima domanda (§9.0) non può installarli.
+for cartella, dove, nomi in (
+    (SKILL, "modelli/memoria", ("STATO.md", "CRONOLOGIA.md", "DECISIONI.md", "KAIZEN-MODE.md", "CLAUDE-MEMORY.md")),
+    (EN, "templates/memory", ("STATUS.md", "LOG.md", "DECISIONS.md", "KAIZEN-MODE.md", "CLAUDE-MEMORY.md")),
+):
+    for nome in nomi:
+        if not (cartella / dove / nome).exists():
+            errors.append(f"{cartella.relative_to(ROOT)}: manca il modello {dove}/{nome}")
 
 for cartella, richiesti, manifest in (
     (SKILL, ("LICENSE", "LEGGIMI.md", "LICENSE-KARPATHY-SKILLS.txt"), ".claude-plugin/plugin.json"),

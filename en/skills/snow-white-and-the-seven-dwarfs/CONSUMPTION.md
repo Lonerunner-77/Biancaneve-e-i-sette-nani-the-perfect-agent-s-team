@@ -1,6 +1,6 @@
 # How much the skill costs
 
-_Measured on version 1.20.1 (24 December 2026). Characters are counted on the files; tokens are an
+_Measured on version 1.21.0 (28 December 2026). Characters are counted on the files; tokens are an
 **estimate** (in English roughly one token per 3.5–4 characters), not a measurement. For an exact
 figure, run `/context` in Claude Code before and after «ACTIVATE the dwarves»._
 
@@ -8,13 +8,13 @@ figure, run `/context` in Claude Code before and after «ACTIVATE the dwarves».
 
 | When | What enters the context | Tokens (estimate) |
 |---|---|---|
-| The skill is installed but you are not using it | Only its description (938 characters) | 230–270 per conversation |
-| You say «ACTIVATE the dwarves» | `SKILL.md` (17,859 characters) | 4,500–5,100 |
-| First time on a project | + `rules/memory.md` and the template `CLAUDE-dwarfs-project.md` | + 2,800–3,200 |
-| A dwarf starts (Claude Code, real agents) | Its card, **in the dwarf's own context**, not the main one | 1,400–3,100 per dwarf |
-| In a chat without agents (claude.ai) | The cards of the dwarves SNOW WHITE plays | 1,400–3,100 per card |
+| The skill is installed but you are not using it | Only its description (976 characters) | 240–280 per conversation |
+| You say «ACTIVATE the dwarves» | `SKILL.md` (19,718 characters) | 4,900–5,600 |
+| First time on a project | + `rules/memory.md` and the template `CLAUDE-dwarfs-project.md` | + 3,200–3,700 |
+| A dwarf starts (Claude Code, real agents) | Its card, **in the dwarf's own context**, not the main one | 1,500–3,600 per dwarf |
+| In a chat without agents (claude.ai) | The cards of the dwarves SNOW WHITE plays | 1,500–3,600 per card |
 
-Before 1.16.0, `SKILL.md` was 30,215 characters (7,500–8,600 tokens): the core now weighs about half.
+Before 1.16.0, `SKILL.md` was 30,215 characters (7,500–8,600 tokens): the core is now about a third lighter.
 
 ## The layered skill
 
@@ -23,37 +23,37 @@ report. The rest lives in files that are read **only when needed**:
 
 | File | Characters | Tokens (estimate) | Who reads it, and when |
 |---|---:|---:|---|
-| `rules/dwarves-skills.md` | 6,549 | 1,600–1,900 | SNEEZY before every job; SNOW WHITE when she writes a brief |
-| `rules/sneezy-skills.md` | 5,179 | 1,300–1,500 | SNEEZY only, only when needed: skills off the list and their conditions |
-| `rules/memory.md` | 6,681 | 1,700–1,900 | SNOW WHITE the first time on a project and before a handoff |
-| `rules/other-uses.md` | 3,211 | 800–920 | Beyond code, «dwarves in person», new project |
-| `rules/on-watch.md` | 6,900 | 1,700–2,000 | Only in the «on watch» rounds |
+| `rules/dwarves-skills.md` | 6,698 | 1,700–1,900 | SNEEZY every time he runs; SNOW WHITE when she writes a brief |
+| `rules/sneezy-skills.md` | 5,404 | 1,400–1,500 | SNEEZY only, only when needed: skills off the list and their conditions |
+| `rules/memory.md` | 8,157 | 2,000–2,300 | SNOW WHITE the first time on a project and before a handoff |
+| `rules/other-uses.md` | 3,231 | 810–920 | Beyond code, «dwarves in person», new project |
+| `rules/on-watch.md` | 6,932 | 1,700–2,000 | Only in the «on watch» rounds |
 | `rules/karpathy.md` | 2,374 | 590–680 | HAPPY always; SNOW WHITE when she writes a plan |
 | `rules/clear-writing.md` | 1,632 | 410–470 | DOC always |
 | `rules/certainty.md` | 1,661 | 420–470 | Whenever a certainty grade is given |
-| `rules/hats/` (one file per dwarf) | 2,130–2,645 each | 530–760 each | Only in decision mode: each dwarf reads their own |
-| `templates/` (brief, reports, handoff) | 1,100–1,500 each | 280–430 each | When that document is written |
+| `rules/hats/` (one file per dwarf) | 2,130–2,731 each | 530–780 each | Only in decision mode: each dwarf reads their own |
+| `templates/` (brief, reports, handoff) | 1,109–1,686 each | 280–480 each | When that document is written |
 
 ## The dwarves' cards
 
 | Card | Characters | Tokens (estimate) |
 |---|---:|---:|
-| SNOW WHITE | 6,467 | 1,600–1,800 |
-| SLEEPY | 7,822 | 2,000–2,200 |
-| DOPEY | 5,729 | 1,400–1,600 |
-| HAPPY | 6,208 | 1,600–1,800 |
-| GRUMPY | 6,574 | 1,600–1,900 |
-| DOC | 7,504 | 1,900–2,100 |
-| BASHFUL | 9,754 | 2,400–2,800 |
-| SNEEZY | 10,768 | 2,700–3,100 |
+| SNOW WHITE | 8,506 | 2,100–2,400 |
+| SLEEPY | 8,539 | 2,100–2,400 |
+| DOPEY | 6,101 | 1,500–1,700 |
+| HAPPY | 6,727 | 1,700–1,900 |
+| GRUMPY | 7,793 | 1,900–2,200 |
+| DOC | 9,737 | 2,400–2,800 |
+| BASHFUL | 11,093 | 2,800–3,200 |
+| SNEEZY | 12,768 | 3,200–3,600 |
 
 With real agents (Claude Code) each card stays in its dwarf's context, together with the card's
 preloaded skills; only the report comes back to the main context.
 
 ## `dwarves-tools` (recommended)
 
-It is not preloaded. When a dwarf opens it, `SKILL.md` comes in (5,704 characters, 1,400–1,600 tokens),
-then **only the file of the tool it needs**: 4,962 to 21,741 characters (1,200–6,200 tokens).
+It is not preloaded. When a dwarf opens it, `SKILL.md` comes in (6,185 characters, 1,500–1,800 tokens),
+then **only the file of the tool it needs**: 4,997 to 21,859 characters (1,200–6,200 tokens).
 
 ## How to spend less
 

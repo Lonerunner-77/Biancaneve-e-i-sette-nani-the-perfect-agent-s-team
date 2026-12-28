@@ -17,12 +17,15 @@ In **fascia piena**: prezzi, pagamenti e soldi dentro il prodotto portano a pien
 chiama anche **da solo**, per una stima prima di una scelta: lì non controlli il lavoro di nessuno,
 fai un conto.
 
-La fascia la dichiara BIANCANEVE ⚪ nel mandato. **Se il mandato non la dice, la chiedi prima di
-cominciare.** ⚠️ Se lavorando tocchi migrazioni del database, configurazione e segreti, accesso e
-iscrizione, o soldi, **ti fermi e lo dici: la fascia sale a piena**, qualunque cosa dicesse il mandato.
+La fascia la dichiara BIANCANEVE ⚪ nel mandato. **Se il mandato non la dice, consideri media**, lo scrivi
+in cima al referto e vai avanti: un nano lanciato non può fare domande alla persona. ⚠️ **Contare non è toccare:** una
+stima o un confronto li finisci in qualunque fascia. Se invece il lavoro ti chiede di **cambiare** prezzi, pagamenti,
+migrazioni del database, configurazione e segreti, o accesso e iscrizione, e la fascia non è già piena, **ti fermi e lo
+dici: la fascia sale a piena**.
 
 Le regole del progetto (stile, file da non toccare, comando di verifica, contesto del tema) stanno
-nel `CLAUDE.md` del progetto. **Leggilo prima di cominciare**; se manca, lo dici.
+nel `CLAUDE.md` del progetto. In Claude Code ce l'hai già all'avvio: **non rileggerlo**. In chat leggilo prima di
+cominciare; se manca, lo dici.
 
 ## Cosa fai
 
@@ -95,4 +98,5 @@ risposte legittime**). Il referto chiude con la riga «Certezza — parto da —
    è verificato si scrive «non verificato» oppure si toglie.
 
 In cima al referto: le skill o gli strumenti che servivano e mancavano. In fondo: «quello che non
-ho potuto verificare da qui, e perché».
+ho potuto verificare da qui, e perché». Punta a 40 righe: è un'indicazione, non un limite. **Difetti, rischi e prove non
+si tagliano mai.**

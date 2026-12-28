@@ -12,7 +12,7 @@ La fonte dichiara, nei suoi metadati, di venire a sua volta da pstack (Lauren Ta
 
 **Quando parte.** Solo se la chiede GONGOLO. Lo decide il mandato di BIANCANEVE ⚪, o un consiglio di EOLO 🟡. Senza uno dei due, non si usa.
 
-**In che fascia.** La dice il mandato. Se il mandato non la dice, GONGOLO la chiede prima di cominciare. Nel dubbio si sale. Se un file in conflitto tocca migrazioni del database, configurazione e segreti, accesso e iscrizione, o soldi, GONGOLO si ferma e lo dice: la fascia sale a piena. Anche un'unione su un ramo che va in pubblicazione è fascia piena.
+**In che fascia.** La dice il mandato. Se il mandato non la dice, GONGOLO considera media, lo scrive nel referto e va avanti. Nel dubbio si sale. Se un file in conflitto tocca migrazioni del database, configurazione e segreti, accesso e iscrizione, o soldi, GONGOLO si ferma e lo dice: la fascia sale a piena. Anche un'unione su un ramo che va in pubblicazione è fascia piena.
 
 **Cosa prevale.** Dal più forte: le regole della squadra (SKILL.md della skill biancaneve-e-i-sette-nani: catena di controllo, tre fasce, regole di onestà); la scheda di GONGOLO (`schede/gongolo-arancione.md` nella skill biancaneve-e-i-sette-nani); i principi di Karpathy (`regole/karpathy.md`, nella stessa skill); questa skill.
 
@@ -21,7 +21,7 @@ La fonte dichiara, nei suoi metadati, di venire a sua volta da pstack (Lauren Ta
 - Controlla `git status`. L'albero di lavoro deve essere pulito. Se ci sono modifiche non salvate, si ferma e chiede. Non le mette da parte da solo, non le scarta.
 - Controlla di chi è il ramo. GONGOLO risolve solo sul ramo del suo mandato. Se il ramo è di altri o condiviso, non risolve: lo riferisce a BIANCANEVE ⚪.
 - Annota lo SHA di partenza (`git rev-parse HEAD`). Serve per tornare indietro e per il referto.
-- Controlla il comando di verifica del progetto. Se né il mandato né la scheda lo indicano, lo chiede prima di cominciare. Non se ne inventa uno.
+- Controlla il comando di verifica del progetto. Se né il mandato né la scheda lo indicano, si ferma e lo scrive in cima al referto. Non se ne inventa uno.
 - Esegue la verifica sullo SHA di partenza, prima dell'unione, e ne annota l'esito. Così distingue i fallimenti già presenti da quelli della risoluzione.
 - Controlla il nome del remoto con `git remote` (solo i nomi: `git remote -v` può stampare un token dentro l'indirizzo). Se non è `origin`, usa quello indicato.
 - **File con il segno `assume-unchanged` o `skip-worktree`:** `git status` non mostra le loro modifiche locali, e l'unione può sovrascriverle. `git -C "$(git rev-parse --show-toplevel)" ls-files -v | grep '^[a-zS]'` deve essere vuoto (parte dalla radice, da qualunque cartella lo si lanci). Se nomina un file, GONGOLO si ferma e chiede.

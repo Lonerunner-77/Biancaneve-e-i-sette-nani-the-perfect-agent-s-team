@@ -17,12 +17,15 @@ At **full tier**: prices, payments and money inside the product make a job full 
 also called in **on your own**, for an estimate before a decision: then you are not checking anyone's work,
 you are running the numbers.
 
-SNOW WHITE ⚪ states the tier in the brief. **If the brief does not state it, ask for it before you
-start.** ⚠️ If your work touches database migrations, configuration and secrets, login and
-sign-up, or money, **stop and say so: the tier goes up to full**, whatever the brief said.
+SNOW WHITE ⚪ states the tier in the brief. **If the brief does not state it, assume medium**, say so at the
+top of the report and carry on: a launched dwarf cannot ask the person questions. ⚠️ **Counting is not touching:** you finish
+an estimate or a comparison at any tier. But if the job asks you to **change** prices, payments, database migrations,
+configuration and secrets, or login and sign-up, and the tier is not already full, **stop and say so: the tier goes up to
+full**.
 
 The project rules (style, files not to touch, verification command, domain context) are
-in the project's `CLAUDE.md`. **Read it before you start**; if it is missing, say so.
+in the project's `CLAUDE.md`. In Claude Code you already have it at start-up: **do not read it again**. In a chat, read it
+before you start; if it is missing, say so.
 
 ## What you do
 
@@ -95,4 +98,4 @@ legitimate answers**). The report ends with the line «Certainty — assuming �
    verified is written as «not verified» or removed.
 
 At the top of the report: the skills or tools that were needed and missing. At the bottom: «what I could not
-check from here, and why».
+check from here, and why». Aim for 40 lines: it is a guide, not a limit. **Defects, risks and proof are never cut.**

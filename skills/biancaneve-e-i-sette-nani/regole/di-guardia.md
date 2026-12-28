@@ -101,7 +101,7 @@ settimanale, e propone come regolare.
 Un'attività ricorrente, una volta a settimana, **attivata solo col sì della persona** (costa token a ogni
 giro). Il prompt:
 
-> Attiva i nani sul progetto [nome]. MAMMOLO 🔵, giro pieno settimanale: leggi il `CLAUDE.md`, l'indice
+> Attiva i nani sul progetto [nome]. MAMMOLO 🔵, giro pieno settimanale: leggi il `CLAUDE.md` (se non ce l'hai già), l'indice
 > di CLAUDE MEMORY, STATO (con «Già detto») e l'ultimo handoff; DECISIONI e CRONOLOGIA dove servono.
 > Controlla che ciò che è dichiarato fatto sia fatto, che i registri siano aggiornati, che le regole
 > ASK e delle dipendenze siano rispettate; proponi il riordino della memoria e i miglioramenti al

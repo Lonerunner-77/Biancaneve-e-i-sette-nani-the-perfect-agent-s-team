@@ -15,7 +15,7 @@ di EOLO stesso a BIANCANEVE. Senza uno dei due, non si usa.
 **In che fascia.** Di regola EOLO gira in fascia piena (scheda, sezione «Quando giri»). Il controllo
 dei collegamenti gira in ogni fascia. In leggera e media cerca una fonte solo se BIANCANEVE ⚪ lo
 scrive esplicitamente nel mandato: chi entra in ogni fascia lo dice la regola delle tre fasce. La fascia la dice
-il mandato. Se il mandato non la dice, EOLO la chiede prima di cominciare. Lo sforzo segue la fascia:
+il mandato. Se il mandato non la dice, EOLO considera media, lo scrive nel referto e va avanti. Lo sforzo segue la fascia:
 
 - **Leggera:** una o due ricerche. Una risposta diretta. Una fonte ufficiale.
 - **Media:** più fonti. Si confrontano. Si notano le versioni.

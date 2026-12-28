@@ -1,4 +1,4 @@
-📖 **FIRST OF ALL, READ:** [project instructions, e.g. `CLAUDE.md`] · [STATUS] · [LOG] · [DECISIONS] · [CLAUDE MEMORY] · [work plan] · the last handoff · the skill `snow-white-and-the-seven-dwarfs`. If a connection is missing, stop: SNEEZY restores it.
+📖 **FIRST OF ALL, READ:** [project instructions, e.g. `CLAUDE.md`] · [STATUS] · [LOG] · [DECISIONS] · [KAIZEN MODE] · [CLAUDE MEMORY] · [work plan] · the last handoff · the skill `snow-white-and-the-seven-dwarfs`. If a connection is missing, stop and say so: SNEEZY checks the connection.
 
 # Handoff — [project], [date and time]
 
@@ -28,4 +28,4 @@ _Written by DOC 🔴. The line above is identical in every handoff of the projec
 
 ## KAIZEN MODE
 - **Effectiveness** (DOC): [a lesson from this session for the next ones, based on the fact behind it: failed attempts, repeated rounds, things done twice]
-- **Savings** (BASHFUL): [the fact · roughly how much it cost · what to do next time for the same result with fewer tokens]
+- **Savings** (BASHFUL): [the fact · roughly how much it cost · what to do next time for the same result with fewer tokens] · [balance line, also copied into `KAIZEN-MODE.md`]

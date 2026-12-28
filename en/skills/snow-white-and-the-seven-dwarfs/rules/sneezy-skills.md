@@ -26,12 +26,15 @@ both MIT-licensed projects; the adaptation is the author's own. It is not preloa
 (`dwarves-tools`, `tools/<name>.md`); **the dwarf opens it** and reads only the file for its own
 tool. Each tool's tier is in the skill's index. The name prefix varies depending on
 how it is installed: search for it by name. **Assign a tool only if the skill is installed**; if it is
-missing, recommend that the person install it (README, «Installation», step 4) and carry on
-without it in the meantime.
+missing, write it in the report, SNOW WHITE ⚪ recommends that the person install it (README, «Installation», step 4), and carry
+on without it in the meantime.
 
 ## SNEEZY's skills, one by one
 
-**Skills — active:** — (he is the one who loads and assigns) · **available:** a web and data connector (e.g. Firecrawl, to hand to SLEEPY for reading websites) · web search · `vendor-review` · `skill-creator` · `find-skills` · `agent-reach` · `managed-pentesting-with-strix` · `research` · `context7` · `analytics` · `long-horizon-prompting` · `ToolSearch` and the lists
+**Who talks to the person.** A launched dwarf cannot: wherever it says below that SNEEZY tells or asks the person something, he
+writes it in the report and SNOW WHITE ⚪ passes it on.
+
+**Skills — active:** — (he is the one who chooses and assigns) · **available:** a web and data connector (e.g. Firecrawl, to hand to SLEEPY for reading websites) · web search · `vendor-review` · `skill-creator` · `find-skills` · `agent-reach` · `managed-pentesting-with-strix` · `research` · `context7` · `analytics` · `long-horizon-prompting` · `ToolSearch` and the lists
 - **`agent-reach`, after Firecrawl:** for X, Reddit and YouTube you first use the Firecrawl connector with its data providers (it reads X and Reddit without logging in; Reddit only through a provider, since the direct page is refused). `agent-reach` is for Chinese platforms (Xiaohongshu, Xueqiu, BOSS) or as a free fallback when Firecrawl cannot reach them. ⚠️ For platforms that need a login (Reddit, X, Xiaohongshu…), the first time it runs `agent-reach` **copies that site's login from Chrome** — usually the main account: use a secondary account, and install it only with the person's yes, after telling them this.
 - **Skills available but not installed:** to stay lean, only frequently used skills are installed. The others wait, ready, in a separate folder. When a job calls for one, you propose it to SNOW WHITE ⚪ and, once the person says yes, you install it by copying the folder into the environment's skills; the session then has to be restarted. When the job is finished, propose removing it again.
 - **First activation of `impeccable`:** SLEEPY 🟣 uses it to design and HAPPY 🟠 to build, but you are the one who activates it the first time. Check that the downloaded program passes the hash check; **do not install its hooks** without the person's yes; tell SNOW WHITE ⚪ what was downloaded and where.

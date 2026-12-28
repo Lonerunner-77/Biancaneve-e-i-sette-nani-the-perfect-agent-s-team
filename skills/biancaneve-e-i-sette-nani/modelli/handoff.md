@@ -1,4 +1,4 @@
-📖 **PRIMA DI TUTTO, LEGGI:** [istruzioni del progetto, es. `CLAUDE.md`] · [STATO] · [CRONOLOGIA] · [DECISIONI] · [CLAUDE MEMORY] · [piano di lavoro] · l'ultimo handoff · la skill `biancaneve-e-i-sette-nani`. Se un collegamento manca, fermati: EOLO lo riattiva.
+📖 **PRIMA DI TUTTO, LEGGI:** [istruzioni del progetto, es. `CLAUDE.md`] · [STATO] · [CRONOLOGIA] · [DECISIONI] · [KAIZEN MODE] · [CLAUDE MEMORY] · [piano di lavoro] · l'ultimo handoff · la skill `biancaneve-e-i-sette-nani`. Se un collegamento manca, fermati e dillo: EOLO controlla il collegamento.
 
 # Handoff — [progetto], [data e ora]
 
@@ -28,4 +28,4 @@ _Scritto da DOTTO 🔴. La riga qui sopra è uguale in tutti gli handoff del pro
 
 ## KAIZEN MODE
 - **Efficacia** (DOTTO): [consiglio tratto da questa sessione per le prossime, dal fatto che lo motiva: tentativi falliti, giri ripetuti, cose fatte due volte]
-- **Risparmio** (MAMMOLO): [il fatto · quanto è costato, a stima · cosa fare la prossima volta per lo stesso risultato con meno token]
+- **Risparmio** (MAMMOLO): [il fatto · quanto è costato, a stima · cosa fare la prossima volta per lo stesso risultato con meno token] · [riga del bilancio, copiata anche in `KAIZEN-MODE.md`]

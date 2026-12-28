@@ -25,7 +25,8 @@ litigare o per demolire per il gusto di farlo. Usato troppo, uccide le idee prim
 4. **Le ipotesi fragili:** su cosa regge l'opzione, e cosa succede se una è falsa.
 5. **Almeno un'alternativa o una contromisura** per ogni rischio serio: è il ponte verso il Verde.
 
-**Come:** con un'analisi critica delle idee (`critical-idea-analyst`) e un'analisi preventiva del fallimento (`premortem-engine`), se le hai. Su una decisione di fascia piena lavori **in una testa separata** (agente o
+**Come:** con un'analisi critica delle idee (`critical-idea-analyst`), che hai già se è installata; in fascia piena anche un'analisi preventiva del
+fallimento (`premortem-engine`), che carichi tu prima di cominciare. Lavori sempre **in una testa separata**, se l'ambiente lo permette (agente o
 chat nuova): ricevi solo le opzioni, non il ragionamento di chi le ha costruite.
 
 **Le idee che lo completano:**

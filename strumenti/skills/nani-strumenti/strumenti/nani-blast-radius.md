@@ -9,7 +9,8 @@ Derivata da oh-my-claudecode (https://github.com/Yeachan-Heo/oh-my-claudecode), 
 **Chi la usa.** Solo BRONTOLO 🟢. Solo sulla modifica indicata nel mandato.
 
 **Quando parte.** Parte solo se la chiede BRONTOLO. Lo decide il mandato di BIANCANEVE ⚪, o un
-consiglio di EOLO 🟡. Senza uno dei due, non si usa.
+consiglio di EOLO 🟡. In fascia piena, se c'è codice, lo apre
+sempre: glielo chiede la sua scheda. Altrimenti, senza uno dei due, non si usa.
 
 **Su cosa.** Prima di una modifica rischiosa. Prima di un cambio di firma, di forma dei dati, di
 un comportamento che altro codice usa. Prima di un aggiornamento di dipendenza, di un valore di
@@ -18,7 +19,7 @@ configurazione cambiato, di una migrazione. O quando la persona chiede «cosa pu
 **In che fascia.** Piena. Sotto la piena, solo se la persona ha chiesto espressamente «cosa può
 rompere?» (scheda di BRONTOLO, «Quando giri»). La skill non fa entrare BRONTOLO in fascia media
 per altre vie: sotto la piena il lavoro di GONGOLO 🟠 lo rivede BIANCANEVE ⚪, e in fascia media lo prova anche PISOLO 🟣. La fascia la
-dice il mandato. Se il mandato non la dice, BRONTOLO la chiede prima di cominciare. Se la mappa tocca
+dice il mandato. Se il mandato nomina lo strumento ma non la fascia, BRONTOLO lo usa lo stesso e lo scrive nel referto. Se la mappa tocca
 migrazioni, configurazione e segreti, accesso e iscrizione, o soldi, BRONTOLO si ferma e lo dice:
 la fascia sale a piena.
 

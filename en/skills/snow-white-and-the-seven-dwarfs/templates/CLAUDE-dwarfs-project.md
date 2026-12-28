@@ -64,8 +64,8 @@ The dwarves read them here before starting.
 
 ## The memory — the four files to read every time
 
-SNOW WHITE reads them at every start-up (the parts she needs); DOC always updates them; BASHFUL checks
-LOG and DECISIONS. Templates: the skill's `templates/memory/`.
+SNOW WHITE reads them at every start-up (the parts she needs), plus KAIZEN-MODE; DOC updates them (in light tier one line by
+SNOW WHITE in LOG is enough); BASHFUL checks LOG and DECISIONS. Templates: the skill's `templates/memory/`.
 
 **Chosen file store:** [project folder / Google Drive / SharePoint or OneDrive / other] — [folder location]
 
@@ -74,6 +74,7 @@ LOG and DECISIONS. Templates: the skill's `templates/memory/`.
 | STATUS | [e.g. `STATUS.md`] |
 | LOG | [e.g. `LOG.md`, or a document on Drive with its address] |
 | DECISIONS | [e.g. `docs/DECISIONS.md`] |
+| KAIZEN-MODE | [e.g. `KAIZEN-MODE.md`: lessons and costs per tier] |
 | CLAUDE MEMORY | [e.g. `CLAUDE-MEMORY.md`, or a document on Drive with its address] |
 | CLAUDE-carpathy | [e.g. `CLAUDE-carpathy.md`: HAPPY's principles, adaptable] |
 
@@ -94,10 +95,10 @@ DOC keeps it here, and SNOW WHITE reads it before writing the briefs:
 
 **Line 1** of every handoff in this project, before even the title, is always this:
 
-> 📖 **FIRST OF ALL, READ:** [project instructions, e.g. `CLAUDE.md`] · [STATUS] · [LOG] · [DECISIONS] · [CLAUDE MEMORY] · [work plan] · the last handoff · the skill `snow-white-and-the-seven-dwarfs`. If a connection is missing, stop: SNEEZY restores it.
+> 📖 **FIRST OF ALL, READ:** [project instructions, e.g. `CLAUDE.md`] · [STATUS] · [LOG] · [DECISIONS] · [KAIZEN MODE] · [CLAUDE MEMORY] · [work plan] · the last handoff · the skill `snow-white-and-the-seven-dwarfs`. If a connection is missing, stop and say so: SNEEZY checks the connection.
 
 Every handoff, the PAUSE one included, has a **«KAIZEN MODE»** section: lessons from the session just closed, for the
 next ones — first on effectiveness, then on saving tokens for the same result. DOC writes it; BASHFUL supplies the
-«Savings» part from his quick round.
+«Savings» part, with the balance line, from his quick round.
 
 The four honesty rules and the A–E certainty scale apply as in the skill (§5).

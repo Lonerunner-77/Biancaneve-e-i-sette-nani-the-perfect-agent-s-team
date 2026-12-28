@@ -13,8 +13,7 @@ consiglio di EOLO 🟡. Senza uno dei due, non si usa.
 
 **In che fascia.** Solo quando gira MAMMOLO: il giro settimanale, due referti che si
 contraddicono, i lavori di fascia piena. Il giro settimanale e i referti in contraddizione non
-dipendono dalla fascia. La fascia la dice il mandato. Se il mandato non la dice, MAMMOLO la chiede
-prima di cominciare.
+dipendono dalla fascia. La fascia la dice il mandato. Se il mandato non la dice, MAMMOLO considera media, lo scrive nel referto e va avanti.
 
 **Cosa prevale.** Questo ordine, dal più forte:
 

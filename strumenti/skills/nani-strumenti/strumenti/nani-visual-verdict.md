@@ -10,7 +10,7 @@ Derivata da oh-my-claudecode (https://github.com/Yeachan-Heo/oh-my-claudecode), 
 
 **Quando parte.** Solo se BIANCANEVE ⚪ lo scrive nel mandato, o se EOLO 🟡 la consiglia per quel lavoro. Serve quando una schermata deve somigliare a un modello: un disegno, un'immagine di riferimento, una schermata approvata prima.
 
-**La fascia.** Media o piena. In leggera non si usa: costa più di quello che trova. Se il mandato non dice la fascia, PISOLO la chiede prima di cominciare. In fascia piena PISOLO prova insieme a BRONTOLO 🟢: PISOLO confronta, BRONTOLO cerca di rompere. Se lavorando si toccano sicurezza, dati personali, soldi, migrazioni o pubblicazione, PISOLO si ferma e lo dice: la fascia sale.
+**La fascia.** Media o piena. In leggera non si usa: costa più di quello che trova. Se il mandato non dice la fascia, PISOLO considera media, lo scrive nel referto e va avanti. In fascia piena PISOLO prova insieme a BRONTOLO 🟢: PISOLO confronta, BRONTOLO cerca di rompere. Se lavorando si toccano sicurezza, dati personali, soldi, migrazioni o pubblicazione, PISOLO si ferma e lo dice: la fascia sale.
 
 **Cosa serve prima di cominciare.**
 - Almeno un'immagine di riferimento. Senza modello non c'è confronto: PISOLO lo scrive e si ferma.

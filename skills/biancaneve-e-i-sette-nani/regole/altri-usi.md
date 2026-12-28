@@ -25,8 +25,8 @@ fare alla persona vera**. Fasce e catena restano attive.
 
 1. **Si scelgono i nani che servono davvero.** Sette è il massimo, non un obbligo.
 2. **Si scrive il `CLAUDE.md` del progetto** da `modelli/CLAUDE-progetto-nani.md`, con i percorsi dei
-   quattro file della memoria. Quando `CLAUDE.md` e una scheda si contraddicono, **vince il `CLAUDE.md`**.
-3. **Si chiede dove depositare i cinque file** (§9.0) e si creano quelli che mancano.
+   file della memoria. Quando `CLAUDE.md` e una scheda si contraddicono, **vince il `CLAUDE.md`**.
+3. **Si chiede dov'è la cartella del progetto**, vi si depositano i sei file (§9.0) e si creano quelli che mancano.
 4. **Se non si usa il plugin**, si copiano le schede dei nani in `.claude/agents/` (non quella di BIANCANEVE).
 5. ⚠️ **Si datano, e si riscrivono insieme.** Su un progetto vero le schede sono rimaste otto giorni a
    dire il falso dopo un cambio di ruoli. **Quando un ruolo cambia, la scheda si riscrive subito.**

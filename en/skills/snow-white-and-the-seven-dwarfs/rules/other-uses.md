@@ -25,8 +25,8 @@ put to the actual person**. Tiers and the chain of checks stay in force.
 
 1. **Choose only the dwarves you actually need.** Seven is the maximum, not a requirement.
 2. **Write the project's `CLAUDE.md`** from `templates/CLAUDE-dwarfs-project.md`, with the paths of the
-   four memory files. When `CLAUDE.md` and a card conflict, **`CLAUDE.md` wins**.
-3. **Ask where to store the five files** (§9.0) and create the ones that are missing.
+   memory files. When `CLAUDE.md` and a card conflict, **`CLAUDE.md` wins**.
+3. **Ask where the project folder is**, store the six files there (§9.0) and create the ones that are missing.
 4. **If you do not use the plugin**, copy the dwarves' cards into `.claude/agents/` (not SNOW WHITE's).
 5. ⚠️ **Date the cards, and rewrite them together.** On a real project the cards stayed
    wrong for eight days after a change of roles. **When a role changes, rewrite the card straight away.**

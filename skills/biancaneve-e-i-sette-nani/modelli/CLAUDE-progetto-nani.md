@@ -64,8 +64,8 @@ I nani le leggono da qui prima di cominciare.
 
 ## La memoria — i quattro file da leggere sempre
 
-BIANCANEVE li legge a ogni avvio (la parte che serve); DOTTO li aggiorna sempre; MAMMOLO controlla
-CRONOLOGIA e DECISIONI. Modelli: `modelli/memoria/` della skill.
+BIANCANEVE li legge a ogni avvio (la parte che serve), con KAIZEN-MODE in più; DOTTO li aggiorna (in fascia leggera basta
+una riga di BIANCANEVE in CRONOLOGIA); MAMMOLO controlla CRONOLOGIA e DECISIONI. Modelli: `modelli/memoria/` della skill.
 
 **Deposito scelto:** [cartella del progetto / Google Drive / SharePoint o OneDrive / altro] — [indirizzo della cartella]
 
@@ -74,6 +74,7 @@ CRONOLOGIA e DECISIONI. Modelli: `modelli/memoria/` della skill.
 | STATO | [es. `STATO.md`] |
 | CRONOLOGIA | [es. `CRONOLOGIA.md`, o un documento su Drive con indirizzo] |
 | DECISIONI | [es. `docs/DECISIONI.md`] |
+| KAIZEN-MODE | [es. `KAIZEN-MODE.md`: lezioni e costi per fascia] |
 | CLAUDE MEMORY | [es. `CLAUDE-MEMORY.md`, o un documento su Drive con indirizzo] |
 | CLAUDE-carpathy | [es. `CLAUDE-carpathy.md`: i principi di GONGOLO, adattabili] |
 
@@ -94,10 +95,10 @@ DOTTO lo tiene qui, e BIANCANEVE lo legge prima di scrivere i mandati:
 
 La **riga 1** di ogni handoff di questo progetto, prima anche del titolo, è sempre questa:
 
-> 📖 **PRIMA DI TUTTO, LEGGI:** [istruzioni del progetto, es. `CLAUDE.md`] · [STATO] · [CRONOLOGIA] · [DECISIONI] · [CLAUDE MEMORY] · [piano di lavoro] · l'ultimo handoff · la skill `biancaneve-e-i-sette-nani`. Se un collegamento manca, fermati: EOLO lo riattiva.
+> 📖 **PRIMA DI TUTTO, LEGGI:** [istruzioni del progetto, es. `CLAUDE.md`] · [STATO] · [CRONOLOGIA] · [DECISIONI] · [KAIZEN MODE] · [CLAUDE MEMORY] · [piano di lavoro] · l'ultimo handoff · la skill `biancaneve-e-i-sette-nani`. Se un collegamento manca, fermati e dillo: EOLO controlla il collegamento.
 
 Ogni handoff, anche quello di PAUSA, ha la voce **«KAIZEN MODE»**: consigli tratti dalla sessione appena chiusa per le
 prossime, prima per l'efficacia e poi per il risparmio di token a parità di risultato. DOTTO la scrive; la parte
-«Risparmio» la dà MAMMOLO, dal suo giro rapido.
+«Risparmio», con la riga del bilancio, la dà MAMMOLO, dal suo giro rapido.
 
 Le quattro regole di onestà e la scala di certezza A–E valgono come nella skill (§5).

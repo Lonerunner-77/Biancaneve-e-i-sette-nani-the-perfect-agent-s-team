@@ -6,12 +6,12 @@ license: "Proprietaria (vedi LICENSE); componenti di terzi con licenza MIT (vedi
 
 # nani-strumenti — la cassetta degli strumenti dei nani
 
-_Versione 1.2.1._
+_Versione 1.3.0._
 
 Undici strumenti per la squadra «Biancaneve e i sette nani», uno per file. Questo file è solo
 l'indice: le istruzioni stanno nei file della cartella `strumenti/`. **È la cassetta degli attrezzi dei
 nani:** la consiglia EOLO 🟡 nei mandati, e senza di lei MAMMOLO, BRONTOLO, GONGOLO, EOLO e PISOLO
-lavorano senza i loro strumenti. Costo: questo indice circa 1.600–1.900 token, poi solo il file dello
+lavorano senza i loro strumenti. Costo: questo indice circa 1.800–2.100 token, poi solo il file dello
 strumento (1.400–7.200).
 
 Derivati da oh-my-claudecode (https://github.com/Yeachan-Heo/oh-my-claudecode), © 2025 Yeachan Heo,
@@ -25,10 +25,10 @@ progetti di terzi: è scritto per i nani.
 ## Come si usa
 
 1. **Chi la apre.** Solo un nano della squadra, quando il mandato di BIANCANEVE ⚪ o il consiglio di
-   EOLO 🟡 nomina uno strumento. Fuori dalla squadra dei nani questa skill non si usa. Unica
-   eccezione: BIANCANEVE ⚪ può leggere `nani-principles` quando scrive un piano.
+   EOLO 🟡 nomina uno strumento. In fascia piena, se c'è codice, BRONTOLO 🟢 apre sempre i suoi due: glielo chiede la sua scheda. Fuori dalla squadra dei nani questa skill non si usa. Unica
+   eccezione fuori dai nani: BIANCANEVE ⚪ può leggere `nani-principles` quando scrive un piano.
 2. **Solo i suoi file.** Un nano apre solo i file degli strumenti che la tabella gli assegna e che il
-   mandato nomina, e li legge per intero. Non legge gli altri: costano token e non sono suoi. Se gli
+   mandato (o la sua scheda) nomina, e li legge per intero. Non legge gli altri: costano token e non sono suoi. Se gli
    serve lo strumento di un altro nano, lo dice a BIANCANEVE ⚪.
 3. **Cosa prevale.** In ogni file la sezione «Come la usa …» prevale sulle istruzioni d'origine. Le
    regole della squadra e la scheda del nano prevalgono su tutto il file.
@@ -36,6 +36,9 @@ progetti di terzi: è scritto per i nani.
 5. **Il nome.** Il nome della skill cambia secondo come è installata: `nani-strumenti` su claude.ai,
    `nani-strumenti:nani-strumenti` come plugin di Claude Code, `anthropic-skills:nani-strumenti`
    quando è caricata su claude.ai e vista da Claude Code. Nel dubbio si cerca `nani-strumenti`.
+6. **Chi parla con la persona.** Un nano lanciato non può farle domande. Dove un file dice che il nano «chiede» qualcosa, il nano
+   lo scrive in cima al referto e, se senza risposta non può andare avanti, si ferma lì: la domanda la porta BIANCANEVE ⚪, che poi
+   riprende lo stesso nano. Se manca solo la fascia, il nano considera media, lo scrive e prosegue.
 
 Nei file, «questa skill» vuol dire lo strumento di quel file.
 

@@ -9,7 +9,8 @@ Derived from oh-my-claudecode (https://github.com/Yeachan-Heo/oh-my-claudecode),
 **Who uses it.** Only GRUMPY 🟢. Only on the change named in the brief.
 
 **When it starts.** It starts only if GRUMPY asks for it. That is decided by SNOW WHITE ⚪'s brief, or by
-advice from SNEEZY 🟡. Without one of the two, it is not used.
+advice from SNEEZY 🟡. At full tier, if there is code, he always
+opens it: his card requires it. Otherwise, without one of the two, it is not used.
 
 **On what.** Before a risky change. Before a change to a signature, to the shape of data, or to a
 behaviour that other code relies on. Before a dependency upgrade, a changed configuration value, a
@@ -18,7 +19,7 @@ migration. Or when the person asks «what could this break?».
 **In which tier.** Full. Below full, only if the person has explicitly asked «what could this
 break?» (GRUMPY's card, «When you run»). The skill does not bring GRUMPY into medium tier by any
 other route: below full, HAPPY 🟠's work is reviewed by SNOW WHITE ⚪, and in medium tier SLEEPY 🟣 also tests it. The tier
-is set by the brief. If the brief does not set it, GRUMPY asks for it before starting. If the map touches
+is set by the brief. If the brief names the tool but not the tier, GRUMPY uses it anyway and says so in the report. If the map touches
 migrations, configuration and secrets, access and sign-up, or money, GRUMPY stops and says so:
 the tier goes up to full.
 

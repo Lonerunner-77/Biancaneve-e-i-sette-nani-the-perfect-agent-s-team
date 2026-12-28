@@ -8,7 +8,7 @@ Derivata da oh-my-claudecode (https://github.com/Yeachan-Heo/oh-my-claudecode), 
 
 **Chi la usa.** MAMMOLO 🔵, per controllare il processo. BIANCANEVE ⚪ può leggerla quando scrive un piano (Foundational Thinking, Outcome-oriented execution, Sequence work into verifiable units, Exhaust the design space), senza copiarla nei mandati. Per il resto la legge quando MAMMOLO cita un principio nel referto. Questo non la fa partire: la avvia solo MAMMOLO.
 
-**Quando parte.** Solo se la chiede MAMMOLO, dentro la squadra dei nani. Mai nelle sessioni normali. Lo decide il mandato di BIANCANEVE, o un consiglio di EOLO 🟡. Gira quando gira MAMMOLO: giro settimanale, due referti che si contraddicono, fascia piena. Non sui lavori singoli di fascia leggera o media. Se due referti si contraddicono in fascia leggera o media, solo sul punto conteso. Se il mandato non dice la fascia, MAMMOLO la chiede prima.
+**Quando parte.** Solo se la chiede MAMMOLO, dentro la squadra dei nani. Mai nelle sessioni normali. Lo decide il mandato di BIANCANEVE, o un consiglio di EOLO 🟡. Gira quando gira MAMMOLO: giro settimanale, due referti che si contraddicono, fascia piena. Non sui lavori singoli di fascia leggera o media. Se due referti si contraddicono in fascia leggera o media, solo sul punto conteso. Se il mandato non dice la fascia, MAMMOLO considera media, lo scrive nel referto e va avanti.
 
 **Cosa prevale.** Dal più forte: SKILL.md della skill biancaneve-e-i-sette-nani (catena di controllo, tre fasce, regole di onestà); la scheda del nano; `regole/karpathy.md` e `regole/scrittura-chiara.md` della skill biancaneve-e-i-sette-nani; poi questa skill.
 
@@ -32,7 +32,7 @@ Derivata da oh-my-claudecode (https://github.com/Yeachan-Heo/oh-my-claudecode), 
 - Se un principio e la richiesta della persona sono in conflitto, vince la persona.
 - Nessuno lancia altri agenti o sottoagenti. Solo BIANCANEVE attiva i nani.
 - Non si cancella niente di file o di memoria. Ciò che è superato si marca SUPERATO.
-- «Never block on the human» non fa mai saltare la domanda sulla fascia e le decisioni del committente. Queste si chiedono sempre. Chi tocca una delle quattro cose che portano a piena si ferma e lo dice (regola delle tre fasce): la fascia sale da sola, non si chiede.
+- «Never block on the human» non fa mai saltare le decisioni del committente: il nano le scrive in cima al referto e le porta BIANCANEVE ⚪. Chi tocca una delle quattro cose che portano a piena si ferma e lo dice (regola delle tre fasce): la fascia sale da sola, non si chiede.
 - Dove un principio di GONGOLO tocca Karpathy, vince Karpathy. Una riprogettazione, uno strumento nuovo o una cancellazione di codice si fanno solo se il mandato lo dice.
 
 **Come riferisce.** Nel referto di MAMMOLO, come dice la scheda:
@@ -160,7 +160,7 @@ Before trusting, reporting, or acting on a measured number, find what limits it 
 
 ### Never block on the human
 
-Tempted to ask "should I do X?" on reversible work. Proceed, present the result, let the human course-correct; reserve questions for genuine product calls no experiment can settle. Carried by every nano. [nani: never skips the fascia question or the committente's decisions, which are always asked; whoever touches one of the four triggers of piena stops and says so (rule of the three fasce): the fascia rises by itself. For GONGOLO Karpathy §1 applies: if the request is unclear, he asks before building.]
+Tempted to ask "should I do X?" on reversible work. Proceed, present the result, let the human course-correct; reserve questions for genuine product calls no experiment can settle. Carried by every nano. [nani: never skips the committente's decisions: they go at the top of the report and BIANCANEVE asks them; a missing fascia counts as media; whoever touches one of the four triggers of piena stops and says so (rule of the three fasce): the fascia rises by itself. For GONGOLO Karpathy §1 applies: if the request is unclear, he writes the question in the report before building.]
 
 ## Meta
 

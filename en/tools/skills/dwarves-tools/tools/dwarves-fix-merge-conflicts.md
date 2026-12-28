@@ -12,7 +12,7 @@ The source states, in its metadata, that it comes in turn from pstack (Lauren Ta
 
 **When it starts.** Only if HAPPY asks for it. That is decided by SNOW WHITE ⚪'s brief, or by advice from SNEEZY 🟡. Without one of the two, it is not used.
 
-**In which tier.** The brief sets it. If the brief does not set it, HAPPY asks for it before starting. When in doubt, go up. If a conflicting file touches database migrations, configuration and secrets, access and sign-up, or money, HAPPY stops and says so: the tier goes up to full. A merge on a branch that is going to be released is also full tier.
+**In which tier.** The brief sets it. If the brief does not set it, HAPPY assumes medium, says so in the report and carries on. When in doubt, go up. If a conflicting file touches database migrations, configuration and secrets, access and sign-up, or money, HAPPY stops and says so: the tier goes up to full. A merge on a branch that is going to be released is also full tier.
 
 **What prevails.** Strongest first: the team rules (SKILL.md of the snow-white-and-the-seven-dwarfs skill: chain of checks, three tiers, honesty rules); HAPPY's card (`cards/happy-orange.md` in the snow-white-and-the-seven-dwarfs skill); Karpathy's principles (`rules/karpathy.md`, in the same skill); this skill.
 
@@ -21,7 +21,7 @@ The source states, in its metadata, that it comes in turn from pstack (Lauren Ta
 - He checks `git status`. The working tree must be clean. If there are unsaved changes, he stops and asks. He does not set them aside on his own, and does not discard them.
 - He checks who owns the branch. HAPPY resolves only on the branch named in his brief. If the branch belongs to others or is shared, he does not resolve: he reports it to SNOW WHITE ⚪.
 - He notes the starting SHA (`git rev-parse HEAD`). It is needed to go back and for the report.
-- He checks the project's verification command. If neither the brief nor the card names it, he asks for it before starting. He does not make one up.
+- He checks the project's verification command. If neither the brief nor the card names it, he stops and writes it at the top of the report. He does not make one up.
 - He runs the verification on the starting SHA, before the merge, and notes the result. That way he can tell failures that were already there from failures caused by the resolution.
 - He checks the remote's name with `git remote` (names only: `git remote -v` can print a token inside the address). If it is not `origin`, he uses the one shown.
 - **Files flagged `assume-unchanged` or `skip-worktree`:** `git status` does not show their local changes, and the merge can overwrite them. `git -C "$(git rev-parse --show-toplevel)" ls-files -v | grep '^[a-zS]'` must be empty (it starts from the root, whichever folder it is run from). If it names a file, HAPPY stops and asks.

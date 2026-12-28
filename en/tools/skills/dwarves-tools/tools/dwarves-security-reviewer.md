@@ -6,10 +6,10 @@ Derived from oh-my-claudecode (https://github.com/Yeachan-Heo/oh-my-claudecode),
 
 ## How GRUMPY uses it (overrides the rest)
 
-**Who and when.** Only GRUMPY 🟢, with a brief from SNOW WHITE ⚪ or on SNEEZY's 🟡 recommendation.
-Without one of the two, it is not used.
+**Who and when.** Only GRUMPY 🟢, with a brief from SNOW WHITE ⚪ or on SNEEZY's 🟡 recommendation. At full tier, if there is code, he always
+opens it: his card requires it. Otherwise, without one of the two, it is not used.
 
-**Tier.** Full. If the brief does not state it, GRUMPY asks before he starts. If the
+**Tier.** Full. If the brief names the tool but not the tier, GRUMPY uses it anyway and says so in the report. If the
 work touches database migrations, configuration and secrets, login and sign-up, or money,
 GRUMPY stops and says so: the tier goes up to full.
 

@@ -24,7 +24,7 @@ all'inizio si decide come pensare, alla fine si guarda cosa è uscito e cosa far
 2. **Le opzioni sono le stesse per tutti:** ogni cappello ha guardato tutte le opzioni sul tavolo,
    non solo la preferita; se il Verde ne ha aggiunte di nuove, dici quali cappelli le devono ancora guardare.
 3. **Cosa manca ancora per decidere:** un dato, una domanda alla persona, un cappello da rifare.
-4. **Il Nero in testa separata**, se la decisione è di fascia piena.
+4. **Il Nero in testa separata**, in ogni fascia, se l'ambiente lo permette; anche i Numeri, se ci sono soldi veri.
 
 **Consegna:** in apertura, la domanda e la sequenza; in chiusura, «pronta per la sintesi» oppure
 l'elenco di cosa rifare e chi lo rifà. Proponi, non rifai: i cappelli li rifà chi li porta.

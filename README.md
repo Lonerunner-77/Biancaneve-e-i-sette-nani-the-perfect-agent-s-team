@@ -5,7 +5,7 @@
 🇮🇹 Italiano · 🇬🇧 [Read in English](README.en.md)
 
 [![Licenza](https://img.shields.io/badge/licenza-proprietaria-lightgrey.svg)](LICENSE)
-[![Versione](https://img.shields.io/badge/versione-1.20.1-blue.svg)](CHANGELOG.md)
+[![Versione](https://img.shields.io/badge/versione-1.21.0-blue.svg)](CHANGELOG.md)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-orange.svg)](#1-claude-code--come-plugin-consigliato)
 [![claude.ai](https://img.shields.io/badge/claude.ai-skill-purple.svg)](#2-claudeai--come-skill)
 [![Lingue](https://img.shields.io/badge/lingue-italiano%20%7C%20english-white.svg)](#quale-edizione)
@@ -28,8 +28,10 @@ C'è in **due edizioni, italiana e inglese**, con le stesse regole e la stessa v
   soldi o i dati personali passano da tutti.
 - **Due modalità.** *Operativa*, quando c'è qualcosa da fare. *Decisoria*, quando c'è solo da
   scegliere: ogni nano porta uno dei sei cappelli per pensare di De Bono, più il cappello dei numeri.
-- **Una memoria che non si perde.** Quattro file letti a ogni sessione e aggiornati sempre, nel
-  posto che scegli tu: la cartella del progetto, Google Drive, SharePoint o OneDrive.
+- **Una memoria che non si perde.** La prima volta ti chiede dov'è la cartella del progetto e vi installa i
+  file (stato, cronologia, decisioni, KAIZEN…): sul disco, su Google Drive, SharePoint o OneDrive.
+- **Costi sotto controllo.** I nani che registrano, controllano e collegano girano su Sonnet, chi costruisce su Opus. Una
+  tabella segna quanto è costato ogni lavoro e se la fascia era giusta.
 - **Onestà dichiarata.** Ogni affermazione importante porta un grado di certezza da A a E, ogni
   referto dice cosa non è stato verificato, e non si inventa nulla: ciò che non è verificato si
   scrive «non verificato» oppure si toglie.
@@ -75,7 +77,7 @@ controllo, **una memoria su file**, e un nano che **conta** prima di decidere.
 | | Nome | Verbo | Cosa fa |
 |---|---|---|---|
 | ⚪ | **BIANCANEVE** | orchestrare | Non è un nano: è l'assistente principale. Legge la memoria, sceglie modalità e fascia, attiva i nani, scrive il referto unico |
-| 🔴 | **DOTTO** | registrare | Tiene la memoria: stato, cronologia, decisioni. Non cancella mai: marca SUPERATO |
+| 🔴 | **DOTTO** | registrare | Tiene la memoria: stato, cronologia, decisioni, KAIZEN. Non cancella mai: marca SUPERATO |
 | 🟢 | **BRONTOLO** | rompere | Prova a rompere ciò che è stato costruito. Trova solo difetti, e dà sempre un'alternativa. Critica anche il disegno di PISOLO |
 | 🔵 | **MAMMOLO** | controllare | Controlla il processo: ciò che è dichiarato fatto è fatto davvero? Se c'è una specifica, confronta il lavoro finito con quella |
 | 🟠 | **GONGOLO** | costruire | Scrive il codice e fa il lavoro, con i principi di Karpathy |
@@ -113,7 +115,7 @@ li attiva solo BIANCANEVE.
 PISOLO disegna → BRONTOLO critica il disegno → GONGOLO costruisce → PISOLO apre il risultato e lo prova.
 
 La fascia la dice BIANCANEVE **prima di cominciare**, con il perché. Tu la cambi con una parola.
-Nel dubbio si sale, mai si scende.
+Nel dubbio si sale, mai si scende. In fascia leggera i registri costano una riga: DOTTO e MAMMOLO non partono.
 
 > **Perché le fasce.** Su un progetto vero, tre agenti in parallelo sono costati circa 590.000 token
 > e 13 minuti, e hanno trovato 25 difetti e prodotto 4 decisioni. Ottimo su un lotto grosso,
@@ -137,15 +139,21 @@ Quando non c'è niente da costruire ma c'è da scegliere, ogni nano porta un cap
 Il **+1** è il cappello dei numeri: nei sei di De Bono l'economia non ha un posto suo, e una
 decisione senza conti è un'opinione. **La decisione resta tua.**
 
+Di norma parte un agente separato solo per il Nero, e per i Numeri se ci sono soldi veri: gli altri cappelli sono passaggi di
+BIANCANEVE. Se vuoi un agente per ogni cappello, scrivi «cappelli completi».
+
 ### La memoria
 
-La prima volta la skill chiede: **«Dove deposito i file?»** Poi crea cinque file e li tiene aggiornati.
+La prima volta la skill chiede: **«Dov'è la cartella del progetto? Ci deposito i file della memoria»**. Poi vi installa sei
+file, li rilegge, ti dice quali ha creato e dove, e li tiene aggiornati. Quelli che esistono già non li sovrascrive. Se non può
+scrivere nella cartella (per esempio in una chat senza collegamenti) te li consegna da scaricare.
 
 | File | Cosa contiene |
 |---|---|
 | `STATO.md` | Dove siamo, cosa è aperto, il prossimo passo |
 | `CRONOLOGIA.md` | Tutto ciò che è stato fatto, in ordine, con la prova |
 | `DECISIONI.md` | L'albo delle decisioni e delle domande aperte |
+| `KAIZEN-MODE.md` | Le lezioni di ogni sessione e la tabella dei costi per fascia |
 | `CLAUDE-MEMORY.md` | Lezioni e preferenze che valgono oltre il progetto |
 | `CLAUDE-carpathy.md` | I principi di chi costruisce, che puoi adattare |
 
@@ -274,10 +282,13 @@ la skill principale.
 ## Primo uso
 
 1. Scrivi **«ATTIVA I nani»** e descrivi il lavoro.
-2. Alla prima volta BIANCANEVE chiede dove depositare i file. Rispondi.
+2. Alla prima volta BIANCANEVE chiede dov'è la cartella del progetto, per installarvi i file della memoria. Rispondi con il
+   percorso, o con il nome della cartella su Drive o SharePoint.
 3. Se il progetto ha regole proprie (stile, comando di verifica, file da non toccare), copia
    `skills/biancaneve-e-i-sette-nani/modelli/CLAUDE-progetto-nani.md` nel `CLAUDE.md` del progetto
    e riempi le parentesi quadre. I nani leggono le regole da lì.
+
+**«nani stato»** ti dice in cinque righe a che punto è il progetto, senza lanciare nessun nano.
 
 **Altre parole che la attivano:** nominare BIANCANEVE o un nano, parlare di fasce o di cappelli,
 chiedere di lavorare «coi nani». Con **«nani in persona [tema]»** i passaggi impersonano le persone
@@ -289,7 +300,12 @@ toccate da una decisione: cosa vogliono, cosa temono, cosa le fa dire no.
 
 **Costa molto?**
 Dipende dalla fascia. In fascia leggera lavorano due ruoli, in piena tutti quelli che servono. Le
-fasce esistono proprio per non pagare il controllo pieno su un dettaglio.
+fasce esistono proprio per non pagare il controllo pieno su un dettaglio. Prima di lanciare più di 3–4 nani BIANCANEVE stima il
+costo e ti chiede il sì.
+
+**Quale modello usano i nani?**
+DOTTO, MAMMOLO ed EOLO Sonnet, GONGOLO Opus, gli altri quello della sessione. Per BIANCANEVE, che è la sessione, è consigliato
+Opus (`/model opus`). Per cambiarlo si modifica la riga `model:` della scheda. Vale in Claude Code, non su claude.ai.
 
 **Devo usare tutti e sette i nani?**
 No. Sette è il massimo, non un obbligo. Un progetto senza soldi in gioco non ha bisogno di CUCCIOLO.

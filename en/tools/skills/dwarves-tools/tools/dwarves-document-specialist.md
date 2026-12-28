@@ -15,7 +15,7 @@ from SNEEZY himself to SNOW WHITE. Without one of the two, it is not used.
 **In which tier.** As a rule SNEEZY runs in full tier (card, «When you run» section). The connection
 check runs in every tier. In light and medium tier he looks for a source only if SNOW WHITE ⚪
 writes so explicitly in the brief: the three-tier rule says who comes in at each tier. The tier is
-set by the brief. If the brief does not set it, SNEEZY asks for it before starting. Effort follows the tier:
+set by the brief. If the brief does not set it, SNEEZY assumes medium, says so in the report and carries on. Effort follows the tier:
 
 - **Light:** one or two searches. A direct answer. One official source.
 - **Medium:** several sources. They are compared. Versions are noted.

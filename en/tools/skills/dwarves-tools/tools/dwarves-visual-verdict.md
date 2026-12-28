@@ -10,7 +10,7 @@ Derived from oh-my-claudecode (https://github.com/Yeachan-Heo/oh-my-claudecode),
 
 **When it starts.** Only if SNOW WHITE ⚪ writes it in the brief, or if SNEEZY 🟡 recommends it for that job. It is for when a screen has to match a reference: a design, a reference image, a previously approved screenshot.
 
-**The tier.** Medium or full. It is not used at light tier: it costs more than it finds. If the brief does not state the tier, SLEEPY asks before he starts. At full tier SLEEPY tests together with GRUMPY 🟢: SLEEPY compares, GRUMPY tries to break it. If the work turns out to touch security, personal data, money, migrations or publishing, SLEEPY stops and says so: the tier goes up.
+**The tier.** Medium or full. It is not used at light tier: it costs more than it finds. If the brief does not state the tier, SLEEPY assumes medium, says so in the report and carries on. At full tier SLEEPY tests together with GRUMPY 🟢: SLEEPY compares, GRUMPY tries to break it. If the work turns out to touch security, personal data, money, migrations or publishing, SLEEPY stops and says so: the tier goes up.
 
 **What is needed before starting.**
 - At least one reference image. Without a reference there is no comparison: SLEEPY writes that down and stops.

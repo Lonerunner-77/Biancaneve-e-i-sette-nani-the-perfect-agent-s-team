@@ -13,7 +13,7 @@ Strumento scritto apposta per i nani, non derivato da oh-my-claudecode: vale la 
 **La fascia.** Quella del mandato. Lo sforzo segue la fascia: leggera, una ricerca o una pagina; media, più fonti confrontate; piena, fonti ufficiali e almeno due indipendenti sui punti che decidono. Se il lavoro tocca soldi, dati personali o pubblicazione, il nano si ferma e lo dice: la fascia sale.
 
 **EOLO, prima di lanciare i nani.**
-1. **Controlla che ci sia.** Gli strumenti di Firecrawl possono essere «differiti»: si caricano con `ToolSearch` (si cerca `firecrawl`). Se il connettore non c'è o non è autenticato, lo chiede alla persona con il punto preciso dove si collega (impostazioni dei connettori). Non chiede mai password, chiavi o token.
+1. **Controlla che ci sia.** Gli strumenti di Firecrawl possono essere «differiti»: si caricano con `ToolSearch` (si cerca `firecrawl`). Se il connettore non c'è o non è autenticato, lo scrive nel referto con il punto preciso dove si collega, e BIANCANEVE ⚪ lo chiede alla persona (impostazioni dei connettori). Non chiede mai password, chiavi o token.
 2. **Lo prova** con una chiamata gratuita in sola lettura: `firecrawl_find_tools` con il solo `objective`. Una risposta lenta non vuol dire scollegato: riprova una volta.
 3. **Sceglie lo strumento** per il lavoro e lo scrive nel mandato, uno per riga col perché:
    - `firecrawl_search` per cercare sul web;

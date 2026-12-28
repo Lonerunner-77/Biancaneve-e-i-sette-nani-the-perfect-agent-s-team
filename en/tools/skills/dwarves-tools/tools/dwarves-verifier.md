@@ -13,8 +13,7 @@ recommendation from SNEEZY 🟡. Without one of the two, it is not used.
 
 **Which tier.** Only when BASHFUL runs: the weekly round, two reports that contradict
 each other, full-tier jobs. The weekly round and contradicting reports do not
-depend on the tier. The brief states the tier. If the brief does not state it, BASHFUL asks
-before he starts.
+depend on the tier. The brief states the tier. If the brief does not state it, BASHFUL assumes medium, says so in the report and carries on.
 
 **What takes precedence.** In this order, strongest first:
 

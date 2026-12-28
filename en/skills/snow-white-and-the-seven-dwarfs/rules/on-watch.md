@@ -101,7 +101,7 @@ round, and proposes adjustments.
 A schedule that runs once a week, **switched on only if the person says yes** (it costs tokens on every
 run). The prompt:
 
-> Activate the dwarves on project [name]. BASHFUL 🔵, weekly full round: read `CLAUDE.md`, the index
+> Activate the dwarves on project [name]. BASHFUL 🔵, weekly full round: read `CLAUDE.md` (if you do not already have it), the index
 > of CLAUDE MEMORY, STATUS (with «Already said») and the last handoff; DECISIONS and LOG as needed.
 > Check that what is reported as done is actually done, that the registers are up to date, that the ASK
 > and dependency rules are followed; propose the memory tidy-up and improvements to the

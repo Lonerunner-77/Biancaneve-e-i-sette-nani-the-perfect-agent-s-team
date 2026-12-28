@@ -6,10 +6,10 @@ Derivata da oh-my-claudecode (https://github.com/Yeachan-Heo/oh-my-claudecode), 
 
 ## Come la usa BRONTOLO (prevale sul resto)
 
-**Chi e quando.** Solo BRONTOLO 🟢, con mandato di BIANCANEVE ⚪ o su consiglio di EOLO 🟡.
-Senza uno dei due, non si usa.
+**Chi e quando.** Solo BRONTOLO 🟢, con mandato di BIANCANEVE ⚪ o su consiglio di EOLO 🟡. In fascia piena, se c'è codice, lo apre
+sempre: glielo chiede la sua scheda. Altrimenti, senza uno dei due, non si usa.
 
-**Fascia.** Piena. Se il mandato non la dice, BRONTOLO la chiede prima di cominciare. Se il
+**Fascia.** Piena. Se il mandato nomina lo strumento ma non la fascia, BRONTOLO lo usa lo stesso e lo scrive nel referto. Se il
 lavoro tocca migrazioni del database, configurazione e segreti, accesso e iscrizione, o soldi,
 BRONTOLO si ferma e lo dice: la fascia sale a piena.
 

@@ -13,7 +13,7 @@ A tool written specifically for the dwarves, not derived from oh-my-claudecode: 
 **The tier.** The brief's. Effort follows the tier: light, one search or one page; medium, several sources compared; full, official sources and at least two independent ones on the points that decide. If the job touches money, personal data or publishing, the dwarf stops and says so: the tier goes up.
 
 **SNEEZY, before launching the dwarves.**
-1. **Checks that it is there.** Firecrawl's tools may be «deferred»: they are loaded with `ToolSearch` (search for `firecrawl`). If the connector is missing or not authenticated, he asks the person for it, saying exactly where to connect it (connector settings). He never asks for passwords, keys or tokens.
+1. **Checks that it is there.** Firecrawl's tools may be «deferred»: they are loaded with `ToolSearch` (search for `firecrawl`). If the connector is missing or not authenticated, he writes it in the report, saying exactly where to connect it, and SNOW WHITE ⚪ asks the person (connector settings). He never asks for passwords, keys or tokens.
 2. **Tests it** with a free read-only call: `firecrawl_find_tools` with only `objective`. A slow answer does not mean it is disconnected: he tries once more.
 3. **Picks the tool** for the job and writes it into the brief, one per line with the reason:
    - `firecrawl_search` to search the web;

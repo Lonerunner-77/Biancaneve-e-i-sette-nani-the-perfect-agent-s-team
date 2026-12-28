@@ -1,6 +1,6 @@
 # STATUS — where we are
 
-> SNOW WHITE ⚪ reads it at every start-up (the header at least). DOC 🔴 updates it at the end of every session.
+> SNOW WHITE ⚪ reads it at every start-up (the header at least). DOC 🔴 updates it at every PAUSE and at the end of a session with medium- or full-tier work.
 
 **Last update:** [date and time] — [what changed, in one or two sentences]. **Open:** [open
 questions, with their number]. **Next:** [the first thing to do].

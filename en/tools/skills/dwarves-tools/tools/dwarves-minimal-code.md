@@ -12,7 +12,7 @@ Derived from oh-my-claudecode (https://github.com/Yeachan-Heo/oh-my-claudecode),
 recommendation from SNEEZY 🟡. Without one of the two, it is not used.
 
 **Which tier.** All three: light, medium, full. The brief states the tier. If the brief does not
-state it, HAPPY asks before he starts. The skill does not change the tier and does not change who
+state it, HAPPY assumes medium, says so in the report and carries on. The skill does not change the tier and does not change who
 reviews the work afterwards.
 
 **What takes precedence.** In this order, strongest first:

@@ -6,12 +6,12 @@ license: "Proprietary (see LICENSE); third-party components under the MIT licens
 
 # dwarves-tools — the dwarves' toolbox
 
-_Version 1.2.1._
+_Version 1.3.0._
 
 Eleven tools for the «Snow White and the Seven Dwarfs» team, one per file. This file is only
 the index: the instructions are in the files in the `tools/` folder. **It is the dwarves' toolbox:**
 SNEEZY 🟡 recommends it in the briefs, and without it BASHFUL, GRUMPY, HAPPY, SNEEZY and SLEEPY work
-without their tools. Cost: this index about 1,400–1,600 tokens, then only the tool's file
+without their tools. Cost: this index about 1,500–1,800 tokens, then only the tool's file
 (1,200–6,200).
 
 Derived from oh-my-claudecode (https://github.com/Yeachan-Heo/oh-my-claudecode), © 2025 Yeachan Heo,
@@ -25,10 +25,10 @@ third-party projects: it was written for the dwarves.
 ## How to use it
 
 1. **Who opens it.** Only a dwarf of the team, when SNOW WHITE ⚪'s brief or SNEEZY 🟡's advice
-   names a tool. Outside the dwarves' team this skill is not used. The one
+   names a tool. At full tier, if there is code, GRUMPY 🟢 always opens his two: his card requires it. Outside the dwarves' team this skill is not used. The one
    exception: SNOW WHITE ⚪ may read `dwarves-principles` when she writes a plan.
 2. **Only his own files.** A dwarf opens only the tool files that the table assigns to him and that the
-   brief names, and reads them in full. He does not read the others: they cost tokens and are not his. If he
+   brief (or his card) names, and reads them in full. He does not read the others: they cost tokens and are not his. If he
    needs another dwarf's tool, he tells SNOW WHITE ⚪.
 3. **What prevails.** In each file the «How … uses it» section overrides the original instructions. The
    team rules and the dwarf's card override the whole file.
@@ -36,6 +36,9 @@ third-party projects: it was written for the dwarves.
 5. **The name.** The skill's name changes with how it is installed: `dwarves-tools` on claude.ai,
    `dwarves-tools:dwarves-tools` as a Claude Code plugin, `anthropic-skills:dwarves-tools`
    when it is uploaded to claude.ai and seen from Claude Code. When in doubt, search for `dwarves-tools`.
+6. **Who talks to the person.** A launched dwarf cannot ask them questions. Where a file says that the dwarf «asks» for something, the
+   dwarf writes it at the top of the report and, if he cannot go on without the answer, stops there: SNOW WHITE ⚪ puts the question
+   and then resumes the same dwarf. If only the tier is missing, the dwarf assumes medium, says so and carries on.
 
 In the files, «this skill» means the tool in that file.
 

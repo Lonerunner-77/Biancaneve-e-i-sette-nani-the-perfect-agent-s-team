@@ -8,7 +8,7 @@ Derived from oh-my-claudecode (https://github.com/Yeachan-Heo/oh-my-claudecode),
 
 **Who uses it.** BASHFUL 🔵, to check the process. SNOW WHITE ⚪ may read it when she writes a plan (Foundational Thinking, Outcome-oriented execution, Sequence work into verifiable units, Exhaust the design space), without copying it into the briefs. Otherwise she reads it when BASHFUL cites a principle in his report. That does not start it: only BASHFUL starts it.
 
-**When it starts.** Only when BASHFUL asks for it, inside the dwarves' team. Never in normal sessions. That is decided by SNOW WHITE's brief, or by a recommendation from SNEEZY 🟡. It runs when BASHFUL runs: the weekly round, two reports that contradict each other, full tier. Not on single light- or medium-tier jobs. If two reports contradict each other at light or medium tier, only on the disputed point. If the brief does not state the tier, BASHFUL asks first.
+**When it starts.** Only when BASHFUL asks for it, inside the dwarves' team. Never in normal sessions. That is decided by SNOW WHITE's brief, or by a recommendation from SNEEZY 🟡. It runs when BASHFUL runs: the weekly round, two reports that contradict each other, full tier. Not on single light- or medium-tier jobs. If two reports contradict each other at light or medium tier, only on the disputed point. If the brief does not state the tier, BASHFUL assumes medium, says so in the report and carries on.
 
 **What takes precedence.** Strongest first: SKILL.md of the snow-white-and-the-seven-dwarfs skill (chain of checks, three tiers, honesty rules); the dwarf's card; `rules/karpathy.md` and `rules/clear-writing.md` of the snow-white-and-the-seven-dwarfs skill; then this skill.
 
@@ -32,7 +32,7 @@ Derived from oh-my-claudecode (https://github.com/Yeachan-Heo/oh-my-claudecode),
 - If a principle and the person's request conflict, the person wins.
 - Nobody launches other agents or subagents. Only SNOW WHITE activates the dwarves.
 - Nothing is deleted from files or memory. Whatever is outdated is marked SUPERSEDED.
-- «Never block on the human» never skips the question about the tier or the client's decisions. Those are always asked. Anyone who touches one of the four things that make a job full tier stops and says so (the three-tier rule): the tier goes up by itself, nobody asks.
+- «Never block on the human» never skips the client's decisions: the dwarf writes them at the top of the report and SNOW WHITE ⚪ asks them. Anyone who touches one of the four things that make a job full tier stops and says so (the three-tier rule): the tier goes up by itself, nobody asks.
 - Where one of HAPPY's principles touches Karpathy, Karpathy wins. A redesign, a new tool or a deletion of code happen only if the brief says so.
 
 **How he reports.** In BASHFUL's report, as the card says:
@@ -160,7 +160,7 @@ Before trusting, reporting, or acting on a measured number, find what limits it 
 
 ### Never block on the human
 
-Tempted to ask "should I do X?" on reversible work. Proceed, present the result, let the human course-correct; reserve questions for genuine product calls no experiment can settle. Carried by every dwarf. [dwarves: never skips the tier question or the client's decisions, which are always asked; whoever touches one of the four things that make a job full tier stops and says so (the three-tier rule): the tier goes up by itself. For HAPPY, Karpathy's *Think before you build* applies: if the request is unclear, he asks before building.]
+Tempted to ask "should I do X?" on reversible work. Proceed, present the result, let the human course-correct; reserve questions for genuine product calls no experiment can settle. Carried by every dwarf. [dwarves: never skips the client's decisions: they go at the top of the report and SNOW WHITE asks them; a missing tier counts as medium; whoever touches one of the four things that make a job full tier stops and says so (the three-tier rule): the tier goes up by itself. For HAPPY, Karpathy's *Think before you build* applies: if the request is unclear, he writes the question in the report before building.]
 
 ## Meta
 

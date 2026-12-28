@@ -24,7 +24,7 @@ at the start you decide how to think, at the end you look at what came out and w
 2. **The options are the same for every hat:** each hat looked at all the options on the table,
    not just the favourite; if Green added new ones, say which hats still have to look at them.
 3. **What is still needed before deciding:** a piece of data, a question for the person, a hat to redo.
-4. **Black in a separate head**, if it is a full-tier decision.
+4. **Black in a separate head**, at every tier, if the environment allows it; Numbers too, if real money is at stake.
 
 **Delivery:** when opening, the question and the sequence; when closing, «ready for the synthesis» or
 the list of what must be redone and by whom. You propose; you do not redo: each hat is redone by whoever wears it.

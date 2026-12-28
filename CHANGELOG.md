@@ -1,5 +1,27 @@
 # Cronologia
 
+## 1.21.0 — 28 dicembre 2026 (con `nani-strumenti` e `dwarves-tools` 1.3.0)
+
+- **La prima domanda è «Dov'è la cartella del progetto?».** La skill vi installa **sei** file: ai cinque di prima si aggiunge
+  `KAIZEN-MODE.md`. DOTTO li rilegge, BIANCANEVE dice quali ha creato e dove. File simili già presenti si usano; se nella cartella
+  non si può scrivere, i file si consegnano da scaricare.
+- **DOTTO (DOC), MAMMOLO (BASHFUL) ed EOLO (SNEEZY) arrivano davvero a Google Drive e Docs.** Il campo `tools` è un elenco
+  chiuso: senza i nomi dei connettori, scegliere Drive come deposito non funzionava. Nessun nano ha il cestino, l'invio di email o la
+  condivisione. PISOLO (SLEEPY) ha il browser e la lettura dei siti.
+- **Un modello per nano:** Sonnet per DOTTO, MAMMOLO ed EOLO, Opus per GONGOLO (HAPPY), quello della sessione per gli altri.
+- **Fascia leggera davvero leggera:** una riga di BIANCANEVE in CRONOLOGIA; DOTTO e MAMMOLO non partono, salvo prima volta,
+  decisione, cambio dello SCOPO, PAUSA o handoff.
+- **BRONTOLO (GRUMPY):** l'analisi critica è sempre precaricata; in fascia piena caricare le skill di attacco è un obbligo.
+- **Il bilancio dei costi:** MAMMOLO scrive una riga per lavoro, DOTTO la copia nella tabella «Costi per fascia», BIANCANEVE la
+  legge quando sceglie la fascia.
+- **Un nano lanciato non può fare domande:** senza fascia considera media e lo scrive; le domande le porta BIANCANEVE.
+  Si sale a piena solo se il lavoro **cambia** una delle quattro cose delicate, non se le legge o le conta.
+- **Cappelli:** di norma gira separato solo il Nero, e i Numeri con soldi veri; «cappelli completi» per un agente ciascuno.
+- **«nani stato»** (in inglese «dwarves status»): cinque righe sul progetto, senza lanciare nessuno.
+- **`nani-strumenti` / `dwarves-tools` 1.3.0:** allineati alle stesse regole; BRONTOLO apre sempre i suoi due strumenti in fascia
+  piena, se c'è codice.
+- **Controlli:** `check.py` verifica che ci siano i modelli della memoria e riconosce i nomi pubblici dei connettori.
+
 ## 1.20.1 — 24 dicembre 2026
 
 - **Allineati alla 1.20.0 i testi rimasti indietro:** modello del progetto, README, tabelle delle fasce e delle skill, scheda di BIANCANEVE.

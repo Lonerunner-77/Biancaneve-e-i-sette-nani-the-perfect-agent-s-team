@@ -1,6 +1,6 @@
 # STATO — dove siamo
 
-> Lo legge BIANCANEVE ⚪ a ogni avvio (almeno la testata). Lo aggiorna DOTTO 🔴 a ogni fine sessione.
+> Lo legge BIANCANEVE ⚪ a ogni avvio (almeno la testata). Lo aggiorna DOTTO 🔴 a ogni PAUSA e a fine sessione dopo lavori di fascia media o piena.
 
 **Ultimo aggiornamento:** [data e ora] — [cosa è cambiato, in una o due frasi]. **Aperte:** [domande
 aperte, con il numero]. **Prossimo:** [la prima cosa da fare].

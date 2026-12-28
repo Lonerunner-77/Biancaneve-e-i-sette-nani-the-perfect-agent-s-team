@@ -75,7 +75,7 @@ def controlla(cartella):
         nome = NOMI.get(p.name.split("-")[0], "?")
         fm = frontmatter_skills(t)
         rel = p.relative_to(cartella)
-        attive = re.search(r"\*\*Skills? — (?:attive|active):\*\*(.*?)\*\*(?:disponibili|available):", t)
+        attive = re.search(r"\*\*Skills? — (?:attive|active):\*\*(.*?)\*\*(?:disponibili|available|da caricare[^*]*|to load[^*]*):", t)
         if attive:
             a = skill_nomi(attive.group(1))
             if a != fm:

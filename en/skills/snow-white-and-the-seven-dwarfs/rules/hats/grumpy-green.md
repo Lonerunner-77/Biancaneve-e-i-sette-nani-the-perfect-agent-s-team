@@ -25,7 +25,8 @@ picking fights or tearing things down for the sake of it. Used too much, it kill
 4. **The fragile assumptions:** what the option rests on, and what happens if one is false.
 5. **At least one alternative or countermeasure** for every serious risk: it is the bridge to Green.
 
-**How:** with a critical analysis of ideas (`critical-idea-analyst`) and a pre-emptive failure analysis (`premortem-engine`), if you have them. On a full-tier decision you work **in a separate head** (agent or
+**How:** with a critical analysis of ideas (`critical-idea-analyst`), which you already have if it is installed; at full tier also a
+pre-emptive failure analysis (`premortem-engine`), which you load before you start. You always work **in a separate head**, if the environment allows it (agent or
 new chat): you receive only the options, not the reasoning of those who built them.
 
 **Ideas that round it out:**
